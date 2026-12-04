@@ -1,0 +1,4884 @@
+{
+  "format": "ffucc-character-arhive-v1",
+  "created_at": "2026-12-04T19:56:23.727105+00:00",
+  "source_game_root": "C:\\VFUN\\ClubMStar_Global",
+  "max_archive_bytes": 19500000,
+  "chunk_bytes": 18500000,
+  "sides": {
+    "S": {
+      "archives": [
+        {
+          "name": "S1.zip",
+          "size": 12216018,
+          "sha256": "9ca8dedd706675348e953bc6f4670c5694dee7c736909b8b4fb881f474aeb51d"
+        },
+        {
+          "name": "S2.zip",
+          "size": 18505866,
+          "sha256": "03084b65567107ac385bd421474d43e6762fa73a133b0973c7a4974a0122c450"
+        },
+        {
+          "name": "S3.zip",
+          "size": 18505866,
+          "sha256": "d58d85d6dfdde09fb6cfe2a00483b96dc3e24063d3524dca4c48f7eaefc119c2"
+        },
+        {
+          "name": "S4.zip",
+          "size": 18505866,
+          "sha256": "883156dc0319e531f10812bc7428075e65b375000e4945a6ba5e79e7ba874d6c"
+        },
+        {
+          "name": "S5.zip",
+          "size": 18505866,
+          "sha256": "278205283017eb1aba86244f964fcbbfa1d1a79587b35f0ec1d68a47d63f2c7f"
+        },
+        {
+          "name": "S6.zip",
+          "size": 18505866,
+          "sha256": "1561ce8a6269112ec77048bdfefc9a87753fe6d73f9892661ac46aa8d1842dac"
+        },
+        {
+          "name": "S7.zip",
+          "size": 18505866,
+          "sha256": "b42b1aa7ce4539aae761ce37c100cb95bdb23d89dfbbce03a66f794dcae45b05"
+        },
+        {
+          "name": "S8.zip",
+          "size": 18505866,
+          "sha256": "556c64085263760a7753e69d4f0bed4e1b5a6e42fe6dafa428b8812b7a596f22"
+        },
+        {
+          "name": "S9.zip",
+          "size": 18505866,
+          "sha256": "19c6f90e94b6d4a1cd0ab42a880d392d445660a3161a57887fa352ea81af75d9"
+        },
+        {
+          "name": "S10.zip",
+          "size": 6754174,
+          "sha256": "1f7de0fbefd065b3f58776fc73074fdd6e178b8cd68f74f630e99f8e500fa586"
+        },
+        {
+          "name": "S11.zip",
+          "size": 18505864,
+          "sha256": "771561eea431cb239c27f01b816f57255a3ef68fbcee89fdd72fceba5bddb483"
+        },
+        {
+          "name": "S12.zip",
+          "size": 18505864,
+          "sha256": "6db7f310f4190dd4da2743f6f2b228a0ee96b40219bf7cc5d00c04c88f48e030"
+        },
+        {
+          "name": "S13.zip",
+          "size": 18540183,
+          "sha256": "98bef254cdef5f31f1d2e0b8693138d29228d6c3d83cd216b8222038246f6167"
+        },
+        {
+          "name": "S14.zip",
+          "size": 10904424,
+          "sha256": "c7737f111ac017865bf264f2cb6651e07c66e1e889092923b55d975b74b57e51"
+        },
+        {
+          "name": "S15.zip",
+          "size": 18505866,
+          "sha256": "c018eee95a26ee001aa63516a89ef427c38ee8513a86e85c75084a1f14ce30a2"
+        },
+        {
+          "name": "S16.zip",
+          "size": 18505866,
+          "sha256": "d14d2b1d1b15afb0276f8aad96c704b494261922403396ae043094f5f2156636"
+        },
+        {
+          "name": "S17.zip",
+          "size": 18505866,
+          "sha256": "cadcbe57070edb061cf0820d4a91798eea1617ba3dce87f8e5f9616ab1c885fc"
+        },
+        {
+          "name": "S18.zip",
+          "size": 18505866,
+          "sha256": "a2160413449838982bac42d39651f18a1658db0002e78883eaa3e5730301d809"
+        },
+        {
+          "name": "S19.zip",
+          "size": 18505866,
+          "sha256": "6165531790f0cc09cc12197e3f1b420d3d0e7e7b339065d22623455b68854d9b"
+        },
+        {
+          "name": "S20.zip",
+          "size": 18505866,
+          "sha256": "eaa03563955c2109a3ae5041d4f2d9c16ef907a00c3b122cedf94006721405b4"
+        },
+        {
+          "name": "S21.zip",
+          "size": 18505866,
+          "sha256": "0c395f30063c6bcd3f5f73df28ce8705254c9bd9b455c660d9ea4d2da223b60a"
+        },
+        {
+          "name": "S22.zip",
+          "size": 18505866,
+          "sha256": "1004e364d2535b565d0b36c1a2253ae7e604d0942f9565ba6337861edc613dfe"
+        },
+        {
+          "name": "S23.zip",
+          "size": 7774392,
+          "sha256": "ac62d50a7ec0d0f05cfd7c09af9d5266b6e3917ba01909de2b9a879bb017deee"
+        },
+        {
+          "name": "S24.zip",
+          "size": 18505864,
+          "sha256": "cbd44bb0bf717feede4454272362e032ee782062f87e6b79bbd4b0d89ea66a4f"
+        },
+        {
+          "name": "S25.zip",
+          "size": 18505864,
+          "sha256": "00963ce94646165b644b05c4695bc6556b2405c7f2d8b015c9b4016a5418f8ca"
+        },
+        {
+          "name": "S26.zip",
+          "size": 13837384,
+          "sha256": "cb19c8062d0d885ae81ff4349e0db1c1bb09b070a6cb3ae59144edf1c1fc7aaf"
+        },
+        {
+          "name": "S27.zip",
+          "size": 17504584,
+          "sha256": "60beb8c6df854f181d007b92049b6a64abe5aa56ac4134f3ac816a7976105e8b"
+        },
+        {
+          "name": "S28.zip",
+          "size": 18505832,
+          "sha256": "07c49c9741b5eb319f27c59613488d2e0051e9b1ac3f0f41ad4a0ff31f32a83e"
+        },
+        {
+          "name": "S29.zip",
+          "size": 18505832,
+          "sha256": "e3cc32d6d71fc91dad64bf12f37459ab15d94c0943c5812b1304a920b2396273"
+        },
+        {
+          "name": "S30.zip",
+          "size": 18505832,
+          "sha256": "e900b49342895817c57d310c5966cbe07bc72d905bf7cad7d91b486b3b15e794"
+        },
+        {
+          "name": "S31.zip",
+          "size": 18505832,
+          "sha256": "5cc0cc95b328ceeade1401e5b65f0ca65a9cf8ae741fda577fb249ca52df080d"
+        },
+        {
+          "name": "S32.zip",
+          "size": 18505832,
+          "sha256": "2c6182862c94a83d4e1dfef7470bc6cc895c9f3c0988166a5a8e71b28c085290"
+        },
+        {
+          "name": "S33.zip",
+          "size": 18505832,
+          "sha256": "e75649f2523f6275a6e72f20c2f6013350d928d705a75ee7da11cb7b97361df5"
+        },
+        {
+          "name": "S34.zip",
+          "size": 17051194,
+          "sha256": "99413a8045bfe2e92fe2eb715f3d64828841863431435332bff720de520734e0"
+        },
+        {
+          "name": "S35.zip",
+          "size": 18505830,
+          "sha256": "9845c34da8d2efe6ac783e5548ac4931402fb4efd8dd83ebde1a01dc8d512f07"
+        },
+        {
+          "name": "S36.zip",
+          "size": 19305263,
+          "sha256": "23e4b94932bf15e9125d1a3897aa1cabed2cfc2ba4dc0ba5bd9978973fe6bbb1"
+        },
+        {
+          "name": "S37.zip",
+          "size": 19413019,
+          "sha256": "58f1dba7bd9b31c50a695e9265f2fa5a1e3fb7d068e9e84ecac63128a01c841f"
+        },
+        {
+          "name": "S38.zip",
+          "size": 17372475,
+          "sha256": "0ad73a399846fa4de0010ab8ce684cd5d9831d92e279a71e7abf64587c797905"
+        },
+        {
+          "name": "S39.zip",
+          "size": 18060571,
+          "sha256": "71e3ed5d5121fa9c2bf03160fed52e3e229deecd91a5b0f09fbeb1897c2e83a3"
+        },
+        {
+          "name": "S40.zip",
+          "size": 16521384,
+          "sha256": "60a4c995481248d1c5f1c6ed289be3141731ed41e7288ac829602a322cbeae63"
+        },
+        {
+          "name": "S41.zip",
+          "size": 19137828,
+          "sha256": "350767e555e3dcd0db57819de6fc9f831379bf2bf1cac3d11f37c5cf47e72011"
+        },
+        {
+          "name": "S42.zip",
+          "size": 16475541,
+          "sha256": "5b49f47767045b729c483950e39ad970461f79b711d791c2a7457cd08f7ead91"
+        },
+        {
+          "name": "S43.zip",
+          "size": 12627712,
+          "sha256": "726b74a00304443b1e5fb997a0d1d7bb5bc40f8752853c9535d84cdf4974e9ce"
+        },
+        {
+          "name": "S44.zip",
+          "size": 16795294,
+          "sha256": "b66ac311ec7247001ac685685f951b93c293826e76e5ef21177545eb208aa613"
+        },
+        {
+          "name": "S45.zip",
+          "size": 17504885,
+          "sha256": "da1f28dfe79228a60437a437e830398eddc9970f6838533a0bbb6c5981ade2c3"
+        },
+        {
+          "name": "S46.zip",
+          "size": 14052980,
+          "sha256": "3c35ab8252320242f86dbe7bc79fb251654c06b8d8bbcae51e2641bfe5f2dd13"
+        },
+        {
+          "name": "S47.zip",
+          "size": 11938338,
+          "sha256": "74cc93695403f3c4f2c4846979b7ace0a937f006d6c5dff634bd5adee30e9b0e"
+        },
+        {
+          "name": "S48.zip",
+          "size": 13212954,
+          "sha256": "e384fb417f87e58300661707b347658cdfe6ae0762166e9713c395f3aeb154f8"
+        },
+        {
+          "name": "S49.zip",
+          "size": 16359147,
+          "sha256": "09b5720d80582c1ec4fb2404b3b8ce6666ec7294798534df79e386d75178bd33"
+        },
+        {
+          "name": "S50.zip",
+          "size": 17307559,
+          "sha256": "ee0573d0362a2fb329ecf13cdc1a03285a92ccea124d285b37ffdc2a68334b2d"
+        },
+        {
+          "name": "S51.zip",
+          "size": 17345366,
+          "sha256": "e0bd9135038cb3cc28510e1e674c09e2248aa43f8e2ec002e0a388ef2ff087f9"
+        },
+        {
+          "name": "S52.zip",
+          "size": 17345452,
+          "sha256": "59805eaf76b9b4ae2033f1d437a056f676f3bdaea78c35056b66ab69154778ae"
+        },
+        {
+          "name": "S53.zip",
+          "size": 17781007,
+          "sha256": "b5677bed6a45c5a11d8b5462e443f6599e510b876586cee7198b0fa1758b9cfb"
+        },
+        {
+          "name": "S54.zip",
+          "size": 4456966,
+          "sha256": "a46cf17ebfadc7240004ca9ba84b4d2a531ac9ae2153183cb827999fee397f07"
+        }
+      ],
+      "files": [
+        {
+          "rel_path": "Binaries/table/AutoNamingTable.tbl",
+          "size": 20480,
+          "sha256": "2b0d77916a0bc52f24bd3968b9df00cbcb2d11d7c9e7812dfe019e37f4ea706a",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S1.zip",
+              "entry": "Binaries/table/AutoNamingTable.tbl",
+              "index": 1,
+              "size": 20480,
+              "sha256": "2b0d77916a0bc52f24bd3968b9df00cbcb2d11d7c9e7812dfe019e37f4ea706a"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/BeautyItemList.tbl",
+          "size": 32768,
+          "sha256": "c44df5ddd3125eb0ed3523feb553c4c6416d3a740f96372d4d7df43a21c38c86",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S1.zip",
+              "entry": "Binaries/table/BeautyItemList.tbl",
+              "index": 1,
+              "size": 32768,
+              "sha256": "c44df5ddd3125eb0ed3523feb553c4c6416d3a740f96372d4d7df43a21c38c86"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/CharCreateTableLT.tbl",
+          "size": 98304,
+          "sha256": "d3a4eae95d63b5c05c9d75b4bc714ba0e959bbcee2cc823a6fca2a769c425356",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S1.zip",
+              "entry": "Binaries/table/CharCreateTableLT.tbl",
+              "index": 1,
+              "size": 98304,
+              "sha256": "d3a4eae95d63b5c05c9d75b4bc714ba0e959bbcee2cc823a6fca2a769c425356"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/ChattingAction.tbl",
+          "size": 36864,
+          "sha256": "56ea424d23139b9fd25680c801de56a5d499fea38ab42a7516ace93d1b27264e",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S1.zip",
+              "entry": "Binaries/table/ChattingAction.tbl",
+              "index": 1,
+              "size": 36864,
+              "sha256": "56ea424d23139b9fd25680c801de56a5d499fea38ab42a7516ace93d1b27264e"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/ExpLevelTable.tbl",
+          "size": 28672,
+          "sha256": "5d176f024ef171f262a6bd107d2856b0fbe25d6608a8d11ead3cfd7bdce2eefb",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S1.zip",
+              "entry": "Binaries/table/ExpLevelTable.tbl",
+              "index": 1,
+              "size": 28672,
+              "sha256": "5d176f024ef171f262a6bd107d2856b0fbe25d6608a8d11ead3cfd7bdce2eefb"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/HomeDBdefaultvalue.tbl",
+          "size": 20480,
+          "sha256": "3e7197286c7b9c55bcafe2b50f40985107c0a9656661096fa5e3b4e7c2839d6a",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S1.zip",
+              "entry": "Binaries/table/HomeDBdefaultvalue.tbl",
+              "index": 1,
+              "size": 20480,
+              "sha256": "3e7197286c7b9c55bcafe2b50f40985107c0a9656661096fa5e3b4e7c2839d6a"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/HomeUCCInfoList.tbl",
+          "size": 376832,
+          "sha256": "12670deff2a87f1594ac6c1c5369fc33d6b6d1848b341eda4fbabbdff74bc683",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S1.zip",
+              "entry": "Binaries/table/HomeUCCInfoList.tbl",
+              "index": 1,
+              "size": 376832,
+              "sha256": "12670deff2a87f1594ac6c1c5369fc33d6b6d1848b341eda4fbabbdff74bc683"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/Localization/ENG/AutoNamingTable.tbl",
+          "size": 24576,
+          "sha256": "ea070ef34248f830a2c2f12cbeab7f0860e1df9f69421304f7160d973c745456",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S1.zip",
+              "entry": "Binaries/table/Localization/ENG/AutoNamingTable.tbl",
+              "index": 1,
+              "size": 24576,
+              "sha256": "ea070ef34248f830a2c2f12cbeab7f0860e1df9f69421304f7160d973c745456"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/Localization/ENG/BeautyItemList.tbl",
+          "size": 32768,
+          "sha256": "c44df5ddd3125eb0ed3523feb553c4c6416d3a740f96372d4d7df43a21c38c86",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S1.zip",
+              "entry": "Binaries/table/Localization/ENG/BeautyItemList.tbl",
+              "index": 1,
+              "size": 32768,
+              "sha256": "c44df5ddd3125eb0ed3523feb553c4c6416d3a740f96372d4d7df43a21c38c86"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/Localization/ENG/CharCreateTableLT.tbl",
+          "size": 98304,
+          "sha256": "8d9b7b8aae7c0466b0fa9f29d9cb9777a8748dc6cad9bff4ba2a13d92ef7bbec",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S1.zip",
+              "entry": "Binaries/table/Localization/ENG/CharCreateTableLT.tbl",
+              "index": 1,
+              "size": 98304,
+              "sha256": "8d9b7b8aae7c0466b0fa9f29d9cb9777a8748dc6cad9bff4ba2a13d92ef7bbec"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/Localization/ENG/ChattingAction.tbl",
+          "size": 45056,
+          "sha256": "20458581aa545ebb0b2abcfc93983bb7151e16180daf10c86f870e00841b6630",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S1.zip",
+              "entry": "Binaries/table/Localization/ENG/ChattingAction.tbl",
+              "index": 1,
+              "size": 45056,
+              "sha256": "20458581aa545ebb0b2abcfc93983bb7151e16180daf10c86f870e00841b6630"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/Localization/ENG/ExpLevelTable.tbl",
+          "size": 28672,
+          "sha256": "5d176f024ef171f262a6bd107d2856b0fbe25d6608a8d11ead3cfd7bdce2eefb",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S1.zip",
+              "entry": "Binaries/table/Localization/ENG/ExpLevelTable.tbl",
+              "index": 1,
+              "size": 28672,
+              "sha256": "5d176f024ef171f262a6bd107d2856b0fbe25d6608a8d11ead3cfd7bdce2eefb"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/Localization/ENG/HomeDBdefaultvalue.tbl",
+          "size": 20480,
+          "sha256": "3e7197286c7b9c55bcafe2b50f40985107c0a9656661096fa5e3b4e7c2839d6a",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S1.zip",
+              "entry": "Binaries/table/Localization/ENG/HomeDBdefaultvalue.tbl",
+              "index": 1,
+              "size": 20480,
+              "sha256": "3e7197286c7b9c55bcafe2b50f40985107c0a9656661096fa5e3b4e7c2839d6a"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/Localization/ENG/HomeUCCInfoList.tbl",
+          "size": 376832,
+          "sha256": "12670deff2a87f1594ac6c1c5369fc33d6b6d1848b341eda4fbabbdff74bc683",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S1.zip",
+              "entry": "Binaries/table/Localization/ENG/HomeUCCInfoList.tbl",
+              "index": 1,
+              "size": 376832,
+              "sha256": "12670deff2a87f1594ac6c1c5369fc33d6b6d1848b341eda4fbabbdff74bc683"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/Localization/ENG/LookatEventList.tbl",
+          "size": 8192,
+          "sha256": "933accc50f8016495a27e21ec54c53c4dc37dabc6e735ee85f78113b94cae134",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S1.zip",
+              "entry": "Binaries/table/Localization/ENG/LookatEventList.tbl",
+              "index": 1,
+              "size": 8192,
+              "sha256": "933accc50f8016495a27e21ec54c53c4dc37dabc6e735ee85f78113b94cae134"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/Localization/ENG/MstarClan.tbl",
+          "size": 32768,
+          "sha256": "26696724a8f1c078745ee7a720b5d7a6bc137476408a0eeb4a38ececdd9c6b05",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S1.zip",
+              "entry": "Binaries/table/Localization/ENG/MstarClan.tbl",
+              "index": 1,
+              "size": 32768,
+              "sha256": "26696724a8f1c078745ee7a720b5d7a6bc137476408a0eeb4a38ececdd9c6b05"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/Localization/ENG/MstarDevToolAnimSet.tbl",
+          "size": 45056,
+          "sha256": "bed1baea2a3b02e842fc8aeacabdc9eb4a1c6347957db13a1586723c9a42c172",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S1.zip",
+              "entry": "Binaries/table/Localization/ENG/MstarDevToolAnimSet.tbl",
+              "index": 1,
+              "size": 45056,
+              "sha256": "bed1baea2a3b02e842fc8aeacabdc9eb4a1c6347957db13a1586723c9a42c172"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/Localization/ENG/MstarHomeGardening.tbl",
+          "size": 9568256,
+          "sha256": "a6a0a552f3fb8b7da7c92bf9bb29c60b4b0de923eaa76e6a3665713d9c610114",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S1.zip",
+              "entry": "Binaries/table/Localization/ENG/MstarHomeGardening.tbl",
+              "index": 1,
+              "size": 9568256,
+              "sha256": "a6a0a552f3fb8b7da7c92bf9bb29c60b4b0de923eaa76e6a3665713d9c610114"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/Localization/ENG/MstarMusicList.tbl",
+          "size": 356352,
+          "sha256": "df22c396d92724ad470947bc3026c52c19ef6626302baf9149c957509859d35e",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S1.zip",
+              "entry": "Binaries/table/Localization/ENG/MstarMusicList.tbl",
+              "index": 1,
+              "size": 356352,
+              "sha256": "df22c396d92724ad470947bc3026c52c19ef6626302baf9149c957509859d35e"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/Localization/ENG/MstarNpcmode.tbl",
+          "size": 40960,
+          "sha256": "f16ed510966b041f10ad130b01aacff2959c5ecdd9d0c02128c8c57691c44de0",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S1.zip",
+              "entry": "Binaries/table/Localization/ENG/MstarNpcmode.tbl",
+              "index": 1,
+              "size": 40960,
+              "sha256": "f16ed510966b041f10ad130b01aacff2959c5ecdd9d0c02128c8c57691c44de0"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/Localization/ENG/MstarObserverCamera.tbl",
+          "size": 8192,
+          "sha256": "3d40ece64d8f1395b21a8c820da8b42946c2c9732786d044c7b2d03042443a83",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S1.zip",
+              "entry": "Binaries/table/Localization/ENG/MstarObserverCamera.tbl",
+              "index": 1,
+              "size": 8192,
+              "sha256": "3d40ece64d8f1395b21a8c820da8b42946c2c9732786d044c7b2d03042443a83"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/Localization/ENG/MstarServerList.tbl",
+          "size": 16384,
+          "sha256": "bd56104b85b85532feebf3751ae0491689c2918862bfa325d225289372c77e79",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S1.zip",
+              "entry": "Binaries/table/Localization/ENG/MstarServerList.tbl",
+              "index": 1,
+              "size": 16384,
+              "sha256": "bd56104b85b85532feebf3751ae0491689c2918862bfa325d225289372c77e79"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/Localization/ENG/MstarSystemData.tbl",
+          "size": 167936,
+          "sha256": "f60533b3c736d02fc9b196efcc2e55d869b2eb3fa68fead6a7fe37ffb867a52d",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S1.zip",
+              "entry": "Binaries/table/Localization/ENG/MstarSystemData.tbl",
+              "index": 1,
+              "size": 167936,
+              "sha256": "f60533b3c736d02fc9b196efcc2e55d869b2eb3fa68fead6a7fe37ffb867a52d"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/Localization/ENG/MstarWedPre.tbl",
+          "size": 36864,
+          "sha256": "0534537230294367827bfb577de827f78c33b969368645cccf7a4df97672aa2c",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S1.zip",
+              "entry": "Binaries/table/Localization/ENG/MstarWedPre.tbl",
+              "index": 1,
+              "size": 36864,
+              "sha256": "0534537230294367827bfb577de827f78c33b969368645cccf7a4df97672aa2c"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/Localization/ENG/MUStageTable.tbl",
+          "size": 20480,
+          "sha256": "be5cb5295ba607f7ca32ed61564c215b0efa3b722e333eff2a48cd60f2599c12",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S1.zip",
+              "entry": "Binaries/table/Localization/ENG/MUStageTable.tbl",
+              "index": 1,
+              "size": 20480,
+              "sha256": "be5cb5295ba607f7ca32ed61564c215b0efa3b722e333eff2a48cd60f2599c12"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/Localization/ENG/PrjNAnimSeqList.tbl",
+          "size": 647168,
+          "sha256": "80b54ee73e246f0e27b56be4d8e417d455be465122e8ec0276466d281a91d57c",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S1.zip",
+              "entry": "Binaries/table/Localization/ENG/PrjNAnimSeqList.tbl",
+              "index": 1,
+              "size": 647168,
+              "sha256": "80b54ee73e246f0e27b56be4d8e417d455be465122e8ec0276466d281a91d57c"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/Localization/ENG/PrjNBrandList.tbl",
+          "size": 153399296,
+          "sha256": "c1ce7b0c1c37344039843bdc02b7b69883a4e6a5bc35bac8b5ef1cc46a76f7bd",
+          "split": true,
+          "parts": [
+            {
+              "archive": "S2.zip",
+              "entry": "Binaries/table/Localization/ENG/PrjNBrandList.tbl.__part001",
+              "index": 1,
+              "size": 18500000,
+              "sha256": "d1467d27f6419a407267cf49e2d2c421c8aa7eda8ea0649bf6c8b776f86cc7b7"
+            },
+            {
+              "archive": "S3.zip",
+              "entry": "Binaries/table/Localization/ENG/PrjNBrandList.tbl.__part002",
+              "index": 2,
+              "size": 18500000,
+              "sha256": "f1823d471d5046590c2400004b6e6a4f009766b447e3948f6b4b0976458f4790"
+            },
+            {
+              "archive": "S4.zip",
+              "entry": "Binaries/table/Localization/ENG/PrjNBrandList.tbl.__part003",
+              "index": 3,
+              "size": 18500000,
+              "sha256": "b9377a2782fd26bf97da0bb56e25dfab308c5a3be023fe613124b7e960aca5e8"
+            },
+            {
+              "archive": "S5.zip",
+              "entry": "Binaries/table/Localization/ENG/PrjNBrandList.tbl.__part004",
+              "index": 4,
+              "size": 18500000,
+              "sha256": "598ee9ddd288b8d24030410899f385e97e828ef309c7674163da488813adcf0d"
+            },
+            {
+              "archive": "S6.zip",
+              "entry": "Binaries/table/Localization/ENG/PrjNBrandList.tbl.__part005",
+              "index": 5,
+              "size": 18500000,
+              "sha256": "ec4784d85d30bc241c4ec25e5a1b62cfcae2a62a83ec41627dd233ec73c1f24d"
+            },
+            {
+              "archive": "S7.zip",
+              "entry": "Binaries/table/Localization/ENG/PrjNBrandList.tbl.__part006",
+              "index": 6,
+              "size": 18500000,
+              "sha256": "8bf171a8a0d0435085a4c295990d61df01207566f28aba190eed8d9b49fa4739"
+            },
+            {
+              "archive": "S8.zip",
+              "entry": "Binaries/table/Localization/ENG/PrjNBrandList.tbl.__part007",
+              "index": 7,
+              "size": 18500000,
+              "sha256": "01425b5d6107f89f50554e1a6f5968530a3fb1ca877895034f12f8957e737fe4"
+            },
+            {
+              "archive": "S9.zip",
+              "entry": "Binaries/table/Localization/ENG/PrjNBrandList.tbl.__part008",
+              "index": 8,
+              "size": 18500000,
+              "sha256": "2b66d709b0f32ac80751b89c76a7221a296c7f60600e436e35e14823c85f776a"
+            },
+            {
+              "archive": "S10.zip",
+              "entry": "Binaries/table/Localization/ENG/PrjNBrandList.tbl.__part009",
+              "index": 9,
+              "size": 5399296,
+              "sha256": "5278a490aa9afb2f91954389ebd8721cecdd87e308a3b989d2409cb2c34c29c8"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/Localization/ENG/PrjNCharacterDBdefaultvalue.tbl",
+          "size": 86016,
+          "sha256": "bac6ab4e01d87f3d52e996bef627969ca2f87abc681a3ef5f7e9be8966c078d3",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S10.zip",
+              "entry": "Binaries/table/Localization/ENG/PrjNCharacterDBdefaultvalue.tbl",
+              "index": 1,
+              "size": 86016,
+              "sha256": "bac6ab4e01d87f3d52e996bef627969ca2f87abc681a3ef5f7e9be8966c078d3"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/Localization/ENG/PrjNConstellation.tbl",
+          "size": 843776,
+          "sha256": "32271209d7697e4780be8deba155cd97be5795444c1b58f3cf663844b0499b42",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S10.zip",
+              "entry": "Binaries/table/Localization/ENG/PrjNConstellation.tbl",
+              "index": 1,
+              "size": 843776,
+              "sha256": "32271209d7697e4780be8deba155cd97be5795444c1b58f3cf663844b0499b42"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/Localization/ENG/PrjNCurrencyList.tbl",
+          "size": 8192,
+          "sha256": "6238000d6a20a58c16eca284fe4ec5c94de8b08c7c1e0ab6873256511ddc5ee8",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S10.zip",
+              "entry": "Binaries/table/Localization/ENG/PrjNCurrencyList.tbl",
+              "index": 1,
+              "size": 8192,
+              "sha256": "6238000d6a20a58c16eca284fe4ec5c94de8b08c7c1e0ab6873256511ddc5ee8"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/Localization/ENG/PrjNEvent.tbl",
+          "size": 151552,
+          "sha256": "d677148e7dc3fec24bb21a6cc9d51da0c793141621e8ed6cd0d51d861024411b",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S10.zip",
+              "entry": "Binaries/table/Localization/ENG/PrjNEvent.tbl",
+              "index": 1,
+              "size": 151552,
+              "sha256": "d677148e7dc3fec24bb21a6cc9d51da0c793141621e8ed6cd0d51d861024411b"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/Localization/ENG/PrjNEventList.tbl",
+          "size": 262144,
+          "sha256": "542c98aac2e1d91b40f296675c0d2e8ce1ed635534d193d2038a1019b0775cdf",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S10.zip",
+              "entry": "Binaries/table/Localization/ENG/PrjNEventList.tbl",
+              "index": 1,
+              "size": 262144,
+              "sha256": "542c98aac2e1d91b40f296675c0d2e8ce1ed635534d193d2038a1019b0775cdf"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/Localization/ENG/PrjNItemList.tbl",
+          "size": 44101632,
+          "sha256": "d259d11b3662e62dee00c2b60618eda4463e31415986376f2c7b6041e6c59b3e",
+          "split": true,
+          "parts": [
+            {
+              "archive": "S11.zip",
+              "entry": "Binaries/table/Localization/ENG/PrjNItemList.tbl.__part001",
+              "index": 1,
+              "size": 18500000,
+              "sha256": "39e7cae56f66e17634460f53befa3b424b1fb43a1aadcccd8c080ef62d47303c"
+            },
+            {
+              "archive": "S12.zip",
+              "entry": "Binaries/table/Localization/ENG/PrjNItemList.tbl.__part002",
+              "index": 2,
+              "size": 18500000,
+              "sha256": "43b55d60e6f6cefa0c1ede00f77926561f8e26c1b4f29fec1181893d546c0b7a"
+            },
+            {
+              "archive": "S13.zip",
+              "entry": "Binaries/table/Localization/ENG/PrjNItemList.tbl.__part003",
+              "index": 3,
+              "size": 7101632,
+              "sha256": "4c9e71e992921f9e30a17d9e51997844f81f31abe4fe1de4fe7c7af6d841d9f1"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/Localization/ENG/PrjNItemType.tbl",
+          "size": 32768,
+          "sha256": "4450b8851abba9bb95681e998500aa8b38c6070f03bd62c8314ac4864f457243",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S13.zip",
+              "entry": "Binaries/table/Localization/ENG/PrjNItemType.tbl",
+              "index": 1,
+              "size": 32768,
+              "sha256": "4450b8851abba9bb95681e998500aa8b38c6070f03bd62c8314ac4864f457243"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/Localization/ENG/PrjNLoungeInfo.tbl",
+          "size": 122880,
+          "sha256": "17ea102b663d57b45d7ef72d443505d05292aa609b4f01d0e0a19cd849541d4f",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S13.zip",
+              "entry": "Binaries/table/Localization/ENG/PrjNLoungeInfo.tbl",
+              "index": 1,
+              "size": 122880,
+              "sha256": "17ea102b663d57b45d7ef72d443505d05292aa609b4f01d0e0a19cd849541d4f"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/Localization/ENG/PrjNMessageTable.tbl",
+          "size": 331776,
+          "sha256": "8df37ad9285f6bdff6beaf88fec86593bb5d25839775959ee4825ea9ab249903",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S13.zip",
+              "entry": "Binaries/table/Localization/ENG/PrjNMessageTable.tbl",
+              "index": 1,
+              "size": 331776,
+              "sha256": "8df37ad9285f6bdff6beaf88fec86593bb5d25839775959ee4825ea9ab249903"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/Localization/ENG/PrjNMinigame.tbl",
+          "size": 16384,
+          "sha256": "3e93c1f57540238faa45dd63bedaa4fd8f6d4cffd1daf31d3b5a6e45024c720e",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S13.zip",
+              "entry": "Binaries/table/Localization/ENG/PrjNMinigame.tbl",
+              "index": 1,
+              "size": 16384,
+              "sha256": "3e93c1f57540238faa45dd63bedaa4fd8f6d4cffd1daf31d3b5a6e45024c720e"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/Localization/ENG/PrjNMissionList.tbl",
+          "size": 786432,
+          "sha256": "b77e454780f7bb30dc38a1a2350ca3ad0546f07bc6d60243de59e667e59cbde2",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S13.zip",
+              "entry": "Binaries/table/Localization/ENG/PrjNMissionList.tbl",
+              "index": 1,
+              "size": 786432,
+              "sha256": "b77e454780f7bb30dc38a1a2350ca3ad0546f07bc6d60243de59e667e59cbde2"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/Localization/ENG/PrjNNPC.tbl",
+          "size": 200704,
+          "sha256": "0c9da776dcc2768bff685d26d3da70d1e235e6772cab0907beefbd64ca12c3ae",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S13.zip",
+              "entry": "Binaries/table/Localization/ENG/PrjNNPC.tbl",
+              "index": 1,
+              "size": 200704,
+              "sha256": "0c9da776dcc2768bff685d26d3da70d1e235e6772cab0907beefbd64ca12c3ae"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/Localization/ENG/PrjNPetList.tbl",
+          "size": 966656,
+          "sha256": "bf596cd830237908b1230c7245a9eee5d627dd67a271417a3e2f71a1d323b070",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S13.zip",
+              "entry": "Binaries/table/Localization/ENG/PrjNPetList.tbl",
+              "index": 1,
+              "size": 966656,
+              "sha256": "bf596cd830237908b1230c7245a9eee5d627dd67a271417a3e2f71a1d323b070"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/Localization/ENG/PrjNQuestList.tbl",
+          "size": 1761280,
+          "sha256": "09085c7e25c5fbf6a9acf4b846efc73227887e5aaf90bcee6fd09f9a2b51af71",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S13.zip",
+              "entry": "Binaries/table/Localization/ENG/PrjNQuestList.tbl",
+              "index": 1,
+              "size": 1761280,
+              "sha256": "09085c7e25c5fbf6a9acf4b846efc73227887e5aaf90bcee6fd09f9a2b51af71"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/Localization/ENG/PrjNQuiztable.tbl",
+          "size": 16384,
+          "sha256": "54304c8bff05ba13ea3cf7e450764ab67e58db87a7af3cc8df178862800d1eb6",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S13.zip",
+              "entry": "Binaries/table/Localization/ENG/PrjNQuiztable.tbl",
+              "index": 1,
+              "size": 16384,
+              "sha256": "54304c8bff05ba13ea3cf7e450764ab67e58db87a7af3cc8df178862800d1eb6"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/Localization/ENG/PrjNRewardList.tbl",
+          "size": 5558272,
+          "sha256": "c5634ae23b848a02aa0f915e64f376038966711f5d8948f8681dc5bf46ba212a",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S13.zip",
+              "entry": "Binaries/table/Localization/ENG/PrjNRewardList.tbl",
+              "index": 1,
+              "size": 5558272,
+              "sha256": "c5634ae23b848a02aa0f915e64f376038966711f5d8948f8681dc5bf46ba212a"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/Localization/ENG/PrjNServersideFactors.tbl",
+          "size": 176128,
+          "sha256": "6dcf9856574655e40fdd75a47bf8e09d774ed124a92202eeace763017a03a8b1",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S13.zip",
+              "entry": "Binaries/table/Localization/ENG/PrjNServersideFactors.tbl",
+              "index": 1,
+              "size": 176128,
+              "sha256": "6dcf9856574655e40fdd75a47bf8e09d774ed124a92202eeace763017a03a8b1"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/Localization/ENG/PrjNSetupProperties.tbl",
+          "size": 12288,
+          "sha256": "e9b732685df85c8204ca5c351516c43306af3e468bfc4f8348fbbc3fc397ae9a",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S13.zip",
+              "entry": "Binaries/table/Localization/ENG/PrjNSetupProperties.tbl",
+              "index": 1,
+              "size": 12288,
+              "sha256": "e9b732685df85c8204ca5c351516c43306af3e468bfc4f8348fbbc3fc397ae9a"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/Localization/ENG/prjNTitle.tbl",
+          "size": 172032,
+          "sha256": "77aaf2a86bc1e2328d9021a51959883d4846665c8bf4311d3278dc6fbfc48446",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S13.zip",
+              "entry": "Binaries/table/Localization/ENG/prjNTitle.tbl",
+              "index": 1,
+              "size": 172032,
+              "sha256": "77aaf2a86bc1e2328d9021a51959883d4846665c8bf4311d3278dc6fbfc48446"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/Localization/ENG/PrjNTutorialList.tbl",
+          "size": 40960,
+          "sha256": "4ee70dd0c9f509aa4687de6bd1c11f51f59a095b79a0a2480bccb08e9834b4f7",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S13.zip",
+              "entry": "Binaries/table/Localization/ENG/PrjNTutorialList.tbl",
+              "index": 1,
+              "size": 40960,
+              "sha256": "4ee70dd0c9f509aa4687de6bd1c11f51f59a095b79a0a2480bccb08e9834b4f7"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/Localization/ENG/PrjNWaitingRoomInfo.tbl",
+          "size": 16384,
+          "sha256": "614fda0757038f618359f70d0f8e4c25e4a03b706be40fe71e962a545da13578",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S13.zip",
+              "entry": "Binaries/table/Localization/ENG/PrjNWaitingRoomInfo.tbl",
+              "index": 1,
+              "size": 16384,
+              "sha256": "614fda0757038f618359f70d0f8e4c25e4a03b706be40fe71e962a545da13578"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/Localization/ENG/ServerNotice.tbl",
+          "size": 28672,
+          "sha256": "63916ad3739a9dd4ef46fc9b506e68456d554edef2a07217aa6a4dd84cd90968",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S13.zip",
+              "entry": "Binaries/table/Localization/ENG/ServerNotice.tbl",
+              "index": 1,
+              "size": 28672,
+              "sha256": "63916ad3739a9dd4ef46fc9b506e68456d554edef2a07217aa6a4dd84cd90968"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/Localization/ENG/TextFilteringList.tbl",
+          "size": 475136,
+          "sha256": "d158bfccc23e5fa6cf2a3be284c469d2b64ccbcc7ef4ddb0ac69e78849727b11",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S13.zip",
+              "entry": "Binaries/table/Localization/ENG/TextFilteringList.tbl",
+              "index": 1,
+              "size": 475136,
+              "sha256": "d158bfccc23e5fa6cf2a3be284c469d2b64ccbcc7ef4ddb0ac69e78849727b11"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/Localization/RUS/AutoNamingTable.tbl",
+          "size": 24576,
+          "sha256": "a6df8f38cf8526dd32467b6226ba6dda816221ff146c36492823c5144be147c4",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S13.zip",
+              "entry": "Binaries/table/Localization/RUS/AutoNamingTable.tbl",
+              "index": 1,
+              "size": 24576,
+              "sha256": "a6df8f38cf8526dd32467b6226ba6dda816221ff146c36492823c5144be147c4"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/Localization/RUS/BeautyItemList.tbl",
+          "size": 32768,
+          "sha256": "c44df5ddd3125eb0ed3523feb553c4c6416d3a740f96372d4d7df43a21c38c86",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S13.zip",
+              "entry": "Binaries/table/Localization/RUS/BeautyItemList.tbl",
+              "index": 1,
+              "size": 32768,
+              "sha256": "c44df5ddd3125eb0ed3523feb553c4c6416d3a740f96372d4d7df43a21c38c86"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/Localization/RUS/CharCreateTableLT.tbl",
+          "size": 98304,
+          "sha256": "08e94f124a3ed920ede5f32c221e99d3c62f7b9f70e30a6d7f9ae408670ea67a",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S13.zip",
+              "entry": "Binaries/table/Localization/RUS/CharCreateTableLT.tbl",
+              "index": 1,
+              "size": 98304,
+              "sha256": "08e94f124a3ed920ede5f32c221e99d3c62f7b9f70e30a6d7f9ae408670ea67a"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/Localization/RUS/ChattingAction.tbl",
+          "size": 45056,
+          "sha256": "b17b012441207e295393b6878d66f49e6faf577f97da82e3b88cfb2939d373af",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S13.zip",
+              "entry": "Binaries/table/Localization/RUS/ChattingAction.tbl",
+              "index": 1,
+              "size": 45056,
+              "sha256": "b17b012441207e295393b6878d66f49e6faf577f97da82e3b88cfb2939d373af"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/Localization/RUS/ExpLevelTable.tbl",
+          "size": 28672,
+          "sha256": "5d176f024ef171f262a6bd107d2856b0fbe25d6608a8d11ead3cfd7bdce2eefb",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S13.zip",
+              "entry": "Binaries/table/Localization/RUS/ExpLevelTable.tbl",
+              "index": 1,
+              "size": 28672,
+              "sha256": "5d176f024ef171f262a6bd107d2856b0fbe25d6608a8d11ead3cfd7bdce2eefb"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/Localization/RUS/HomeDBdefaultvalue.tbl",
+          "size": 20480,
+          "sha256": "3e7197286c7b9c55bcafe2b50f40985107c0a9656661096fa5e3b4e7c2839d6a",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S13.zip",
+              "entry": "Binaries/table/Localization/RUS/HomeDBdefaultvalue.tbl",
+              "index": 1,
+              "size": 20480,
+              "sha256": "3e7197286c7b9c55bcafe2b50f40985107c0a9656661096fa5e3b4e7c2839d6a"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/Localization/RUS/HomeUCCInfoList.tbl",
+          "size": 376832,
+          "sha256": "12670deff2a87f1594ac6c1c5369fc33d6b6d1848b341eda4fbabbdff74bc683",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S13.zip",
+              "entry": "Binaries/table/Localization/RUS/HomeUCCInfoList.tbl",
+              "index": 1,
+              "size": 376832,
+              "sha256": "12670deff2a87f1594ac6c1c5369fc33d6b6d1848b341eda4fbabbdff74bc683"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/Localization/RUS/LookatEventList.tbl",
+          "size": 8192,
+          "sha256": "933accc50f8016495a27e21ec54c53c4dc37dabc6e735ee85f78113b94cae134",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S13.zip",
+              "entry": "Binaries/table/Localization/RUS/LookatEventList.tbl",
+              "index": 1,
+              "size": 8192,
+              "sha256": "933accc50f8016495a27e21ec54c53c4dc37dabc6e735ee85f78113b94cae134"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/Localization/RUS/MstarClan.tbl",
+          "size": 32768,
+          "sha256": "ce78a36534ded0393cbb6519b45a6adc4d7f480551858b7220e870a9184a1e53",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S13.zip",
+              "entry": "Binaries/table/Localization/RUS/MstarClan.tbl",
+              "index": 1,
+              "size": 32768,
+              "sha256": "ce78a36534ded0393cbb6519b45a6adc4d7f480551858b7220e870a9184a1e53"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/Localization/RUS/MstarDevToolAnimSet.tbl",
+          "size": 45056,
+          "sha256": "bed1baea2a3b02e842fc8aeacabdc9eb4a1c6347957db13a1586723c9a42c172",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S13.zip",
+              "entry": "Binaries/table/Localization/RUS/MstarDevToolAnimSet.tbl",
+              "index": 1,
+              "size": 45056,
+              "sha256": "bed1baea2a3b02e842fc8aeacabdc9eb4a1c6347957db13a1586723c9a42c172"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/Localization/RUS/MstarHomeGardening.tbl",
+          "size": 9584640,
+          "sha256": "8884c790971f840492ae1df1ab8479da62d851d23864d7fe75229bc127d613b3",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S14.zip",
+              "entry": "Binaries/table/Localization/RUS/MstarHomeGardening.tbl",
+              "index": 1,
+              "size": 9584640,
+              "sha256": "8884c790971f840492ae1df1ab8479da62d851d23864d7fe75229bc127d613b3"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/Localization/RUS/MstarMusicList.tbl",
+          "size": 356352,
+          "sha256": "4a3dcc05fdff918c719b1225714c7ae70d5bbbc3b9e1da3ac5ecd07a5b584bff",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S14.zip",
+              "entry": "Binaries/table/Localization/RUS/MstarMusicList.tbl",
+              "index": 1,
+              "size": 356352,
+              "sha256": "4a3dcc05fdff918c719b1225714c7ae70d5bbbc3b9e1da3ac5ecd07a5b584bff"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/Localization/RUS/MstarNpcmode.tbl",
+          "size": 40960,
+          "sha256": "594424b6ac6351d063f5dde16ea041cebaedc94b84c9a8b314716fcde30105dc",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S14.zip",
+              "entry": "Binaries/table/Localization/RUS/MstarNpcmode.tbl",
+              "index": 1,
+              "size": 40960,
+              "sha256": "594424b6ac6351d063f5dde16ea041cebaedc94b84c9a8b314716fcde30105dc"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/Localization/RUS/MstarObserverCamera.tbl",
+          "size": 8192,
+          "sha256": "3d40ece64d8f1395b21a8c820da8b42946c2c9732786d044c7b2d03042443a83",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S14.zip",
+              "entry": "Binaries/table/Localization/RUS/MstarObserverCamera.tbl",
+              "index": 1,
+              "size": 8192,
+              "sha256": "3d40ece64d8f1395b21a8c820da8b42946c2c9732786d044c7b2d03042443a83"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/Localization/RUS/MstarServerList.tbl",
+          "size": 16384,
+          "sha256": "b588c8133f019fda743127d9989f970addf24e1b11bed0242b536d2bc06c58d7",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S14.zip",
+              "entry": "Binaries/table/Localization/RUS/MstarServerList.tbl",
+              "index": 1,
+              "size": 16384,
+              "sha256": "b588c8133f019fda743127d9989f970addf24e1b11bed0242b536d2bc06c58d7"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/Localization/RUS/MstarSystemData.tbl",
+          "size": 184320,
+          "sha256": "2b98001183d5eff04de8908e8bf3660f1956267d87175e3f9aac72198f6dcb35",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S14.zip",
+              "entry": "Binaries/table/Localization/RUS/MstarSystemData.tbl",
+              "index": 1,
+              "size": 184320,
+              "sha256": "2b98001183d5eff04de8908e8bf3660f1956267d87175e3f9aac72198f6dcb35"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/Localization/RUS/MstarWedPre.tbl",
+          "size": 36864,
+          "sha256": "09f4511ad7df3ab5e9d4fdc78fbf7ed4a1833280179fd1cee08161b8c7bcae4c",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S14.zip",
+              "entry": "Binaries/table/Localization/RUS/MstarWedPre.tbl",
+              "index": 1,
+              "size": 36864,
+              "sha256": "09f4511ad7df3ab5e9d4fdc78fbf7ed4a1833280179fd1cee08161b8c7bcae4c"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/Localization/RUS/MUStageTable.tbl",
+          "size": 20480,
+          "sha256": "507aaefc317a66594d48f33cb7c2954574496321858b43e7ddeeb3c7658d4cd4",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S14.zip",
+              "entry": "Binaries/table/Localization/RUS/MUStageTable.tbl",
+              "index": 1,
+              "size": 20480,
+              "sha256": "507aaefc317a66594d48f33cb7c2954574496321858b43e7ddeeb3c7658d4cd4"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/Localization/RUS/PrjNAnimSeqList.tbl",
+          "size": 651264,
+          "sha256": "d47d4ec9b80164d36747aa940ab3c573a9d951749b5f0f515f41183bc8dba655",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S14.zip",
+              "entry": "Binaries/table/Localization/RUS/PrjNAnimSeqList.tbl",
+              "index": 1,
+              "size": 651264,
+              "sha256": "d47d4ec9b80164d36747aa940ab3c573a9d951749b5f0f515f41183bc8dba655"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/Localization/RUS/PrjNBrandList.tbl",
+          "size": 154390528,
+          "sha256": "91840c69757f846d7cbb46d786875e5b82f266c1bb1842a0e1261045c61aa256",
+          "split": true,
+          "parts": [
+            {
+              "archive": "S15.zip",
+              "entry": "Binaries/table/Localization/RUS/PrjNBrandList.tbl.__part001",
+              "index": 1,
+              "size": 18500000,
+              "sha256": "8e40c0ec057bd83a14c568385397d9006c1d4e443ed0bfba4eb7022d839198d3"
+            },
+            {
+              "archive": "S16.zip",
+              "entry": "Binaries/table/Localization/RUS/PrjNBrandList.tbl.__part002",
+              "index": 2,
+              "size": 18500000,
+              "sha256": "0c4bbf93378dc4e0563b1ff39bc0f7c19dd691d09162510a98d7af309453a378"
+            },
+            {
+              "archive": "S17.zip",
+              "entry": "Binaries/table/Localization/RUS/PrjNBrandList.tbl.__part003",
+              "index": 3,
+              "size": 18500000,
+              "sha256": "fa7ebacc534a6c5144128491cedf7ff7e9bd5d92a6a61d1dd305ca4f01d1fdcc"
+            },
+            {
+              "archive": "S18.zip",
+              "entry": "Binaries/table/Localization/RUS/PrjNBrandList.tbl.__part004",
+              "index": 4,
+              "size": 18500000,
+              "sha256": "f77f2291fb2648a106aa905102c11083acc5cf750f11a604e4bd06323e0abf70"
+            },
+            {
+              "archive": "S19.zip",
+              "entry": "Binaries/table/Localization/RUS/PrjNBrandList.tbl.__part005",
+              "index": 5,
+              "size": 18500000,
+              "sha256": "954ae9d1895aaeaa7e402dbfc843dadd13d759b5b13c3f837ac947cc5115cc8e"
+            },
+            {
+              "archive": "S20.zip",
+              "entry": "Binaries/table/Localization/RUS/PrjNBrandList.tbl.__part006",
+              "index": 6,
+              "size": 18500000,
+              "sha256": "f6bc8db06fa01ba0e33bf60a41c3cb397a95fecfa24e3494b774214a4b99752f"
+            },
+            {
+              "archive": "S21.zip",
+              "entry": "Binaries/table/Localization/RUS/PrjNBrandList.tbl.__part007",
+              "index": 7,
+              "size": 18500000,
+              "sha256": "e9e2889bff0af34277ba4711d2503b6ee781b94f7946d5308a500c6efb57959e"
+            },
+            {
+              "archive": "S22.zip",
+              "entry": "Binaries/table/Localization/RUS/PrjNBrandList.tbl.__part008",
+              "index": 8,
+              "size": 18500000,
+              "sha256": "c582738140bc08a21259b40c3a83c638906d509d4ea23377ed0b8dfb6f181a76"
+            },
+            {
+              "archive": "S23.zip",
+              "entry": "Binaries/table/Localization/RUS/PrjNBrandList.tbl.__part009",
+              "index": 9,
+              "size": 6390528,
+              "sha256": "b8793a3fdb5f0e031e7916382c538fa44d4c654f1dfa0f77b0b766742d254fc0"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/Localization/RUS/PrjNCharacterDBdefaultvalue.tbl",
+          "size": 86016,
+          "sha256": "e8efbb0e9b26d031a7a1ccb473319b216ec56c35205ab6b18d28858e3ae7c640",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S23.zip",
+              "entry": "Binaries/table/Localization/RUS/PrjNCharacterDBdefaultvalue.tbl",
+              "index": 1,
+              "size": 86016,
+              "sha256": "e8efbb0e9b26d031a7a1ccb473319b216ec56c35205ab6b18d28858e3ae7c640"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/Localization/RUS/PrjNConstellation.tbl",
+          "size": 856064,
+          "sha256": "f0296542ea09d80e37cc5fce90f726e38d1cca06c1867c5caae6e5fb67643770",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S23.zip",
+              "entry": "Binaries/table/Localization/RUS/PrjNConstellation.tbl",
+              "index": 1,
+              "size": 856064,
+              "sha256": "f0296542ea09d80e37cc5fce90f726e38d1cca06c1867c5caae6e5fb67643770"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/Localization/RUS/PrjNCurrencyList.tbl",
+          "size": 8192,
+          "sha256": "6238000d6a20a58c16eca284fe4ec5c94de8b08c7c1e0ab6873256511ddc5ee8",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S23.zip",
+              "entry": "Binaries/table/Localization/RUS/PrjNCurrencyList.tbl",
+              "index": 1,
+              "size": 8192,
+              "sha256": "6238000d6a20a58c16eca284fe4ec5c94de8b08c7c1e0ab6873256511ddc5ee8"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/Localization/RUS/PrjNEvent.tbl",
+          "size": 151552,
+          "sha256": "6bf53dc5ae7708ba4c857eb4861d95bf3deba0a7b061bce36227ef964ce143b5",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S23.zip",
+              "entry": "Binaries/table/Localization/RUS/PrjNEvent.tbl",
+              "index": 1,
+              "size": 151552,
+              "sha256": "6bf53dc5ae7708ba4c857eb4861d95bf3deba0a7b061bce36227ef964ce143b5"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/Localization/RUS/PrjNEventList.tbl",
+          "size": 278528,
+          "sha256": "08436d6b5e33882486c7d1cad4bc41c4e2765506680775d48316794397d7c0c8",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S23.zip",
+              "entry": "Binaries/table/Localization/RUS/PrjNEventList.tbl",
+              "index": 1,
+              "size": 278528,
+              "sha256": "08436d6b5e33882486c7d1cad4bc41c4e2765506680775d48316794397d7c0c8"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/Localization/RUS/PrjNItemList.tbl",
+          "size": 46473216,
+          "sha256": "497af4c8820d9ec053c98304eaeb84c016b1d9d110736f19f789b6ad3bd77376",
+          "split": true,
+          "parts": [
+            {
+              "archive": "S24.zip",
+              "entry": "Binaries/table/Localization/RUS/PrjNItemList.tbl.__part001",
+              "index": 1,
+              "size": 18500000,
+              "sha256": "348c4b0810c2fe738a1a5705df6c9ff6e4457c974ec7d21bc43a9de5ead16062"
+            },
+            {
+              "archive": "S25.zip",
+              "entry": "Binaries/table/Localization/RUS/PrjNItemList.tbl.__part002",
+              "index": 2,
+              "size": 18500000,
+              "sha256": "680189f31f4c9e7251a94f8158a342b22617b0f44bad3b3c65cf3761c3fc0aaa"
+            },
+            {
+              "archive": "S26.zip",
+              "entry": "Binaries/table/Localization/RUS/PrjNItemList.tbl.__part003",
+              "index": 3,
+              "size": 9473216,
+              "sha256": "9128c69a85f5af1c024294f4c448bb20fed8aa1955650a59c2eeeb6eaa51deb8"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/Localization/RUS/PrjNItemType.tbl",
+          "size": 36864,
+          "sha256": "3ebd88da335e0c5d82325a252070ae764541eb6e5b3a2bd357339965e42f37af",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S26.zip",
+              "entry": "Binaries/table/Localization/RUS/PrjNItemType.tbl",
+              "index": 1,
+              "size": 36864,
+              "sha256": "3ebd88da335e0c5d82325a252070ae764541eb6e5b3a2bd357339965e42f37af"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/Localization/RUS/PrjNLoungeInfo.tbl",
+          "size": 122880,
+          "sha256": "3f8f3d4a0a5f7797504d49b14397936da15016b292d907d7b1bbb0b690fee322",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S26.zip",
+              "entry": "Binaries/table/Localization/RUS/PrjNLoungeInfo.tbl",
+              "index": 1,
+              "size": 122880,
+              "sha256": "3f8f3d4a0a5f7797504d49b14397936da15016b292d907d7b1bbb0b690fee322"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/Localization/RUS/PrjNMessageTable.tbl",
+          "size": 319488,
+          "sha256": "a9003d003fd4dd23f5873992d7f322165ccea9ce6038632f83f1ecd9c7c6411b",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S26.zip",
+              "entry": "Binaries/table/Localization/RUS/PrjNMessageTable.tbl",
+              "index": 1,
+              "size": 319488,
+              "sha256": "a9003d003fd4dd23f5873992d7f322165ccea9ce6038632f83f1ecd9c7c6411b"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/Localization/RUS/PrjNMinigame.tbl",
+          "size": 16384,
+          "sha256": "3e93c1f57540238faa45dd63bedaa4fd8f6d4cffd1daf31d3b5a6e45024c720e",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S26.zip",
+              "entry": "Binaries/table/Localization/RUS/PrjNMinigame.tbl",
+              "index": 1,
+              "size": 16384,
+              "sha256": "3e93c1f57540238faa45dd63bedaa4fd8f6d4cffd1daf31d3b5a6e45024c720e"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/Localization/RUS/PrjNMissionList.tbl",
+          "size": 827392,
+          "sha256": "f3d356043eaef415b4a4873041217d08076276442003349dfd54e8aa8d72c9d7",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S26.zip",
+              "entry": "Binaries/table/Localization/RUS/PrjNMissionList.tbl",
+              "index": 1,
+              "size": 827392,
+              "sha256": "f3d356043eaef415b4a4873041217d08076276442003349dfd54e8aa8d72c9d7"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/Localization/RUS/PrjNNPC.tbl",
+          "size": 204800,
+          "sha256": "4da5c6a8a59182f8760728d779717ee2503b6ddd9d948c90e5e1958159c07fb6",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S26.zip",
+              "entry": "Binaries/table/Localization/RUS/PrjNNPC.tbl",
+              "index": 1,
+              "size": 204800,
+              "sha256": "4da5c6a8a59182f8760728d779717ee2503b6ddd9d948c90e5e1958159c07fb6"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/Localization/RUS/PrjNPetList.tbl",
+          "size": 970752,
+          "sha256": "f6ca15b75ad9d6fa319b73c0a62dafd1a91c2e5ac7ad67e6475d6a46613b9b7d",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S26.zip",
+              "entry": "Binaries/table/Localization/RUS/PrjNPetList.tbl",
+              "index": 1,
+              "size": 970752,
+              "sha256": "f6ca15b75ad9d6fa319b73c0a62dafd1a91c2e5ac7ad67e6475d6a46613b9b7d"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/Localization/RUS/PrjNQuestList.tbl",
+          "size": 1851392,
+          "sha256": "ac85e9b28391efafb9f2364eb1b5c07bb85bb76410b473d66330c9c89a883dc4",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S26.zip",
+              "entry": "Binaries/table/Localization/RUS/PrjNQuestList.tbl",
+              "index": 1,
+              "size": 1851392,
+              "sha256": "ac85e9b28391efafb9f2364eb1b5c07bb85bb76410b473d66330c9c89a883dc4"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/Localization/RUS/PrjNQuiztable.tbl",
+          "size": 8192,
+          "sha256": "5e7c2eeaa5121ddbc9f2a8ad66e92f68cf142d1d0e5e5e48e36e5ee5f869ee84",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S26.zip",
+              "entry": "Binaries/table/Localization/RUS/PrjNQuiztable.tbl",
+              "index": 1,
+              "size": 8192,
+              "sha256": "5e7c2eeaa5121ddbc9f2a8ad66e92f68cf142d1d0e5e5e48e36e5ee5f869ee84"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/Localization/RUS/PrjNRewardList.tbl",
+          "size": 6127616,
+          "sha256": "57662c88193c0f85132db30e2f6299e9d1e11772b3df9003937750d09618e707",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S27.zip",
+              "entry": "Binaries/table/Localization/RUS/PrjNRewardList.tbl",
+              "index": 1,
+              "size": 6127616,
+              "sha256": "57662c88193c0f85132db30e2f6299e9d1e11772b3df9003937750d09618e707"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/Localization/RUS/PrjNServersideFactors.tbl",
+          "size": 176128,
+          "sha256": "6dcf9856574655e40fdd75a47bf8e09d774ed124a92202eeace763017a03a8b1",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S27.zip",
+              "entry": "Binaries/table/Localization/RUS/PrjNServersideFactors.tbl",
+              "index": 1,
+              "size": 176128,
+              "sha256": "6dcf9856574655e40fdd75a47bf8e09d774ed124a92202eeace763017a03a8b1"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/Localization/RUS/PrjNSetupProperties.tbl",
+          "size": 12288,
+          "sha256": "2715a8d56f1d174668103d1046de437a65ae547d41d8fe7da44c543657acf9fb",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S27.zip",
+              "entry": "Binaries/table/Localization/RUS/PrjNSetupProperties.tbl",
+              "index": 1,
+              "size": 12288,
+              "sha256": "2715a8d56f1d174668103d1046de437a65ae547d41d8fe7da44c543657acf9fb"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/Localization/RUS/prjNTitle.tbl",
+          "size": 176128,
+          "sha256": "5a278310fcc9170b9783965cd51679db4aa4601e70dbcd5405a435b57c61e53a",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S27.zip",
+              "entry": "Binaries/table/Localization/RUS/prjNTitle.tbl",
+              "index": 1,
+              "size": 176128,
+              "sha256": "5a278310fcc9170b9783965cd51679db4aa4601e70dbcd5405a435b57c61e53a"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/Localization/RUS/PrjNTutorialList.tbl",
+          "size": 45056,
+          "sha256": "940807d31fe33952471ec7c086d55da66a6bcf60df0f466b1d6ee0b2c949995f",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S27.zip",
+              "entry": "Binaries/table/Localization/RUS/PrjNTutorialList.tbl",
+              "index": 1,
+              "size": 45056,
+              "sha256": "940807d31fe33952471ec7c086d55da66a6bcf60df0f466b1d6ee0b2c949995f"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/Localization/RUS/PrjNWaitingRoomInfo.tbl",
+          "size": 16384,
+          "sha256": "614fda0757038f618359f70d0f8e4c25e4a03b706be40fe71e962a545da13578",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S27.zip",
+              "entry": "Binaries/table/Localization/RUS/PrjNWaitingRoomInfo.tbl",
+              "index": 1,
+              "size": 16384,
+              "sha256": "614fda0757038f618359f70d0f8e4c25e4a03b706be40fe71e962a545da13578"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/Localization/RUS/ServerNotice.tbl",
+          "size": 28672,
+          "sha256": "72cfe105accbc43a639dfb58aceb804793192f322859c9bc4a6fe291a53eadc0",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S27.zip",
+              "entry": "Binaries/table/Localization/RUS/ServerNotice.tbl",
+              "index": 1,
+              "size": 28672,
+              "sha256": "72cfe105accbc43a639dfb58aceb804793192f322859c9bc4a6fe291a53eadc0"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/Localization/RUS/TextFilteringList.tbl",
+          "size": 475136,
+          "sha256": "d158bfccc23e5fa6cf2a3be284c469d2b64ccbcc7ef4ddb0ac69e78849727b11",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S27.zip",
+              "entry": "Binaries/table/Localization/RUS/TextFilteringList.tbl",
+              "index": 1,
+              "size": 475136,
+              "sha256": "d158bfccc23e5fa6cf2a3be284c469d2b64ccbcc7ef4ddb0ac69e78849727b11"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/LookatEventList.tbl",
+          "size": 8192,
+          "sha256": "933accc50f8016495a27e21ec54c53c4dc37dabc6e735ee85f78113b94cae134",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S27.zip",
+              "entry": "Binaries/table/LookatEventList.tbl",
+              "index": 1,
+              "size": 8192,
+              "sha256": "933accc50f8016495a27e21ec54c53c4dc37dabc6e735ee85f78113b94cae134"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/MstarClan.tbl",
+          "size": 32768,
+          "sha256": "b9229d89174a50bb47c646c5af237d70a4487c598dd1b70830822882e98113b5",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S27.zip",
+              "entry": "Binaries/table/MstarClan.tbl",
+              "index": 1,
+              "size": 32768,
+              "sha256": "b9229d89174a50bb47c646c5af237d70a4487c598dd1b70830822882e98113b5"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/MstarDevToolAnimSet.tbl",
+          "size": 45056,
+          "sha256": "bed1baea2a3b02e842fc8aeacabdc9eb4a1c6347957db13a1586723c9a42c172",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S27.zip",
+              "entry": "Binaries/table/MstarDevToolAnimSet.tbl",
+              "index": 1,
+              "size": 45056,
+              "sha256": "bed1baea2a3b02e842fc8aeacabdc9eb4a1c6347957db13a1586723c9a42c172"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/MstarHomeGardening.tbl",
+          "size": 9113600,
+          "sha256": "eb8526e694b0dc8cb3550c54905321d57b5cf700d96472bc28c633f6295e4a74",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S27.zip",
+              "entry": "Binaries/table/MstarHomeGardening.tbl",
+              "index": 1,
+              "size": 9113600,
+              "sha256": "eb8526e694b0dc8cb3550c54905321d57b5cf700d96472bc28c633f6295e4a74"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/MstarMoodAnimationList.tbl",
+          "size": 402,
+          "sha256": "afac892035574cab71d53f2f6441f8f6da8b5fe71ca611fab3108e85e133ef35",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S27.zip",
+              "entry": "Binaries/table/MstarMoodAnimationList.tbl",
+              "index": 1,
+              "size": 402,
+              "sha256": "afac892035574cab71d53f2f6441f8f6da8b5fe71ca611fab3108e85e133ef35"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/MStarMUSecurityFile.tbl",
+          "size": 15000,
+          "sha256": "ef149219913c82942e28c400f3ca7dd4e3b087642a93b0e10646e303f40dd29e",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S27.zip",
+              "entry": "Binaries/table/MStarMUSecurityFile.tbl",
+              "index": 1,
+              "size": 15000,
+              "sha256": "ef149219913c82942e28c400f3ca7dd4e3b087642a93b0e10646e303f40dd29e"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/MstarMusicList.tbl",
+          "size": 348160,
+          "sha256": "0a69932bc3889d54981deeed3d0582ab1a180e542aacd75ecdd1bc7659a3c100",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S27.zip",
+              "entry": "Binaries/table/MstarMusicList.tbl",
+              "index": 1,
+              "size": 348160,
+              "sha256": "0a69932bc3889d54981deeed3d0582ab1a180e542aacd75ecdd1bc7659a3c100"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/MstarNpcmode.tbl",
+          "size": 53248,
+          "sha256": "5b8a33489f73589466faa9df9584707639a88f913cbfa11789d2d7e4394f8d7a",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S27.zip",
+              "entry": "Binaries/table/MstarNpcmode.tbl",
+              "index": 1,
+              "size": 53248,
+              "sha256": "5b8a33489f73589466faa9df9584707639a88f913cbfa11789d2d7e4394f8d7a"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/MstarObserverCamera.tbl",
+          "size": 8192,
+          "sha256": "3d40ece64d8f1395b21a8c820da8b42946c2c9732786d044c7b2d03042443a83",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S27.zip",
+              "entry": "Binaries/table/MstarObserverCamera.tbl",
+              "index": 1,
+              "size": 8192,
+              "sha256": "3d40ece64d8f1395b21a8c820da8b42946c2c9732786d044c7b2d03042443a83"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/MstarServerList.tbl",
+          "size": 16384,
+          "sha256": "5c4e6ac00ed8e81c06db718c56542491691388130d585325befc321682cd6760",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S27.zip",
+              "entry": "Binaries/table/MstarServerList.tbl",
+              "index": 1,
+              "size": 16384,
+              "sha256": "5c4e6ac00ed8e81c06db718c56542491691388130d585325befc321682cd6760"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/MstarSystemData.tbl",
+          "size": 110592,
+          "sha256": "b514e2f6400d221374d4658912481087924bed334d6ecab1ffd9100ccd14debe",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S27.zip",
+              "entry": "Binaries/table/MstarSystemData.tbl",
+              "index": 1,
+              "size": 110592,
+              "sha256": "b514e2f6400d221374d4658912481087924bed334d6ecab1ffd9100ccd14debe"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/MstarWedPre.tbl",
+          "size": 36864,
+          "sha256": "f9de94ced43337c5357e955ef7b2551d5cbfc5896ba0fd4aa10f65625c00525a",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S27.zip",
+              "entry": "Binaries/table/MstarWedPre.tbl",
+              "index": 1,
+              "size": 36864,
+              "sha256": "f9de94ced43337c5357e955ef7b2551d5cbfc5896ba0fd4aa10f65625c00525a"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/MUStageTable.tbl",
+          "size": 20480,
+          "sha256": "edb1a4ac0985c56f62d2942a4d6d2a40d1e262459dff1c4fef82ac6e173741aa",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S27.zip",
+              "entry": "Binaries/table/MUStageTable.tbl",
+              "index": 1,
+              "size": 20480,
+              "sha256": "edb1a4ac0985c56f62d2942a4d6d2a40d1e262459dff1c4fef82ac6e173741aa"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/PrjNAnimSeqList.tbl",
+          "size": 643072,
+          "sha256": "ea736a9a808ba4b96ba5f30c7b8cb1d9e0442a4de9036042039e4500701bfcdc",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S27.zip",
+              "entry": "Binaries/table/PrjNAnimSeqList.tbl",
+              "index": 1,
+              "size": 643072,
+              "sha256": "ea736a9a808ba4b96ba5f30c7b8cb1d9e0442a4de9036042039e4500701bfcdc"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/PrjNBrandList.tbl",
+          "size": 126894080,
+          "sha256": "8c1b4b87399ea434be6705bfc1123ad864cef95e0f15ab520bf1b57117c49671",
+          "split": true,
+          "parts": [
+            {
+              "archive": "S28.zip",
+              "entry": "Binaries/table/PrjNBrandList.tbl.__part001",
+              "index": 1,
+              "size": 18500000,
+              "sha256": "00072d6148dea9e246c65e953003a2fddee6442ac77a95eefd004fc4ca126a20"
+            },
+            {
+              "archive": "S29.zip",
+              "entry": "Binaries/table/PrjNBrandList.tbl.__part002",
+              "index": 2,
+              "size": 18500000,
+              "sha256": "381f14b505fdef1c1251986200e2e2794c5707f107e0cb913df6d929ea40aa19"
+            },
+            {
+              "archive": "S30.zip",
+              "entry": "Binaries/table/PrjNBrandList.tbl.__part003",
+              "index": 3,
+              "size": 18500000,
+              "sha256": "b1ee8fda1cf7575d270caecf45e620e77a7647e7a7cdc442ea4f2e44abcb908b"
+            },
+            {
+              "archive": "S31.zip",
+              "entry": "Binaries/table/PrjNBrandList.tbl.__part004",
+              "index": 4,
+              "size": 18500000,
+              "sha256": "cc14147211cf185bb16f148d244ee00fe9d434ef8034733397e6bfaad6f5c464"
+            },
+            {
+              "archive": "S32.zip",
+              "entry": "Binaries/table/PrjNBrandList.tbl.__part005",
+              "index": 5,
+              "size": 18500000,
+              "sha256": "94fdc19ba96f74ab3c01bb1944abab8e17a2e51e17c3459bd2d14a5dad8dc246"
+            },
+            {
+              "archive": "S33.zip",
+              "entry": "Binaries/table/PrjNBrandList.tbl.__part006",
+              "index": 6,
+              "size": 18500000,
+              "sha256": "434f92222af820e0ebf88019766133fec749dc4664d58be7d7b355037adc5e22"
+            },
+            {
+              "archive": "S34.zip",
+              "entry": "Binaries/table/PrjNBrandList.tbl.__part007",
+              "index": 7,
+              "size": 15894080,
+              "sha256": "2a8fd2da54a5d4ea86afb03f78731525c80d18058cc2a290ee3a0def0a2a7a17"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/PrjNCharacterDBdefaultvalue.tbl",
+          "size": 86016,
+          "sha256": "36edf647b58cac6329dd3fea80c8d7cbbe543047abf93bb3e2aa945e5d0457d8",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S34.zip",
+              "entry": "Binaries/table/PrjNCharacterDBdefaultvalue.tbl",
+              "index": 1,
+              "size": 86016,
+              "sha256": "36edf647b58cac6329dd3fea80c8d7cbbe543047abf93bb3e2aa945e5d0457d8"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/PrjNConstellation.tbl",
+          "size": 643072,
+          "sha256": "e48c99e56a72416e62f1f87aad9df190bab3e3e75b52c129133659c2f3973851",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S34.zip",
+              "entry": "Binaries/table/PrjNConstellation.tbl",
+              "index": 1,
+              "size": 643072,
+              "sha256": "e48c99e56a72416e62f1f87aad9df190bab3e3e75b52c129133659c2f3973851"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/PrjNCurrencyList.tbl",
+          "size": 8192,
+          "sha256": "6238000d6a20a58c16eca284fe4ec5c94de8b08c7c1e0ab6873256511ddc5ee8",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S34.zip",
+              "entry": "Binaries/table/PrjNCurrencyList.tbl",
+              "index": 1,
+              "size": 8192,
+              "sha256": "6238000d6a20a58c16eca284fe4ec5c94de8b08c7c1e0ab6873256511ddc5ee8"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/PrjNEvent.tbl",
+          "size": 151552,
+          "sha256": "367d36fa4a9b9c852388455ec2ec3ee8d4e513e677ad9332cc3dd16cfe2c8ac1",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S34.zip",
+              "entry": "Binaries/table/PrjNEvent.tbl",
+              "index": 1,
+              "size": 151552,
+              "sha256": "367d36fa4a9b9c852388455ec2ec3ee8d4e513e677ad9332cc3dd16cfe2c8ac1"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/PrjNEventList.tbl",
+          "size": 262144,
+          "sha256": "6ee6f23e631d2450e850ff10aca32e8231022f54f73acb631becd21d54e533cc",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S34.zip",
+              "entry": "Binaries/table/PrjNEventList.tbl",
+              "index": 1,
+              "size": 262144,
+              "sha256": "6ee6f23e631d2450e850ff10aca32e8231022f54f73acb631becd21d54e533cc"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/PrjNItemList.tbl",
+          "size": 35778560,
+          "sha256": "6561a4768605eb7d976a4b60fe827f08585d77c6dd47ce627129189a9896c4dc",
+          "split": true,
+          "parts": [
+            {
+              "archive": "S35.zip",
+              "entry": "Binaries/table/PrjNItemList.tbl.__part001",
+              "index": 1,
+              "size": 18500000,
+              "sha256": "ecdb2c656f55af21efdd7a89cac512eda56ea2707ba91add985e6731cc422b43"
+            },
+            {
+              "archive": "S36.zip",
+              "entry": "Binaries/table/PrjNItemList.tbl.__part002",
+              "index": 2,
+              "size": 17278560,
+              "sha256": "ecbef7dab2e9bdc6124da1451ec018efbeefd95600b888eea00430454e3dede1"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/PrjNItemType.tbl",
+          "size": 28672,
+          "sha256": "9a3435a066f8d37a871725d28284da7287b03f109627b2e58a768bb61b5ee78a",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S36.zip",
+              "entry": "Binaries/table/PrjNItemType.tbl",
+              "index": 1,
+              "size": 28672,
+              "sha256": "9a3435a066f8d37a871725d28284da7287b03f109627b2e58a768bb61b5ee78a"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/PrjNLoungeInfo.tbl",
+          "size": 122880,
+          "sha256": "16afa90cade3d38e6a0789db54c39596ac80f1ac504fd295492f000ad40ea4e8",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S36.zip",
+              "entry": "Binaries/table/PrjNLoungeInfo.tbl",
+              "index": 1,
+              "size": 122880,
+              "sha256": "16afa90cade3d38e6a0789db54c39596ac80f1ac504fd295492f000ad40ea4e8"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/PrjNManageTable.tbl",
+          "size": 249,
+          "sha256": "f87211d5a1f4b5502cd1ad44c599696fdd9b93404afec9b8a81e86d229cdbc9c",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S36.zip",
+              "entry": "Binaries/table/PrjNManageTable.tbl",
+              "index": 1,
+              "size": 249,
+              "sha256": "f87211d5a1f4b5502cd1ad44c599696fdd9b93404afec9b8a81e86d229cdbc9c"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/PrjNMessageTable.tbl",
+          "size": 225280,
+          "sha256": "ae05ef5dfdde8543ee0f63e8eb5f80eb116429c5d74f6c4cb4588409a0d8e054",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S36.zip",
+              "entry": "Binaries/table/PrjNMessageTable.tbl",
+              "index": 1,
+              "size": 225280,
+              "sha256": "ae05ef5dfdde8543ee0f63e8eb5f80eb116429c5d74f6c4cb4588409a0d8e054"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/PrjNMinigame.tbl",
+          "size": 16384,
+          "sha256": "3e93c1f57540238faa45dd63bedaa4fd8f6d4cffd1daf31d3b5a6e45024c720e",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S36.zip",
+              "entry": "Binaries/table/PrjNMinigame.tbl",
+              "index": 1,
+              "size": 16384,
+              "sha256": "3e93c1f57540238faa45dd63bedaa4fd8f6d4cffd1daf31d3b5a6e45024c720e"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/PrjNMissionList.tbl",
+          "size": 606208,
+          "sha256": "d71c1fca0d2648295f2cedb77fb1a38e813491518639c398d0fb9e8eeae6c529",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S36.zip",
+              "entry": "Binaries/table/PrjNMissionList.tbl",
+              "index": 1,
+              "size": 606208,
+              "sha256": "d71c1fca0d2648295f2cedb77fb1a38e813491518639c398d0fb9e8eeae6c529"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/PrjNNPC.tbl",
+          "size": 159744,
+          "sha256": "c56921e70fc6dfdd7cec240e2388e1501bc3af232e0a6024d3c3b522fde37aa5",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S36.zip",
+              "entry": "Binaries/table/PrjNNPC.tbl",
+              "index": 1,
+              "size": 159744,
+              "sha256": "c56921e70fc6dfdd7cec240e2388e1501bc3af232e0a6024d3c3b522fde37aa5"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/PrjNPetList.tbl",
+          "size": 860160,
+          "sha256": "5c60231a863afa442e105ae428c08e14a01ab99b77a917221cff905279f00525",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S36.zip",
+              "entry": "Binaries/table/PrjNPetList.tbl",
+              "index": 1,
+              "size": 860160,
+              "sha256": "5c60231a863afa442e105ae428c08e14a01ab99b77a917221cff905279f00525"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/PrjNQuestList.tbl",
+          "size": 1323008,
+          "sha256": "204001de4fc800b6a1809d4fbd03c19e32816f7f4d0928c8b6b6ba35aba49894",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S37.zip",
+              "entry": "Binaries/table/PrjNQuestList.tbl",
+              "index": 1,
+              "size": 1323008,
+              "sha256": "204001de4fc800b6a1809d4fbd03c19e32816f7f4d0928c8b6b6ba35aba49894"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/PrjNQuiztable.tbl",
+          "size": 8192,
+          "sha256": "379a36877741fc340c4404965e4b2b4c4cd71684d250f444ecd443d39dede0df",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S37.zip",
+              "entry": "Binaries/table/PrjNQuiztable.tbl",
+              "index": 1,
+              "size": 8192,
+              "sha256": "379a36877741fc340c4404965e4b2b4c4cd71684d250f444ecd443d39dede0df"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/PrjNRewardList.tbl",
+          "size": 3502080,
+          "sha256": "3eb4dc94353052959732ed57ec5a3a7d6f4a14f75923abab8bb2baf243475df1",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S37.zip",
+              "entry": "Binaries/table/PrjNRewardList.tbl",
+              "index": 1,
+              "size": 3502080,
+              "sha256": "3eb4dc94353052959732ed57ec5a3a7d6f4a14f75923abab8bb2baf243475df1"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/PrjNServersideFactors.tbl",
+          "size": 176128,
+          "sha256": "6dcf9856574655e40fdd75a47bf8e09d774ed124a92202eeace763017a03a8b1",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S37.zip",
+              "entry": "Binaries/table/PrjNServersideFactors.tbl",
+              "index": 1,
+              "size": 176128,
+              "sha256": "6dcf9856574655e40fdd75a47bf8e09d774ed124a92202eeace763017a03a8b1"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/PrjNSetupProperties.tbl",
+          "size": 12288,
+          "sha256": "3fddb4a707c3946dd68460ea7e5156da970858cafe46574c634754aba2a96e6f",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S37.zip",
+              "entry": "Binaries/table/PrjNSetupProperties.tbl",
+              "index": 1,
+              "size": 12288,
+              "sha256": "3fddb4a707c3946dd68460ea7e5156da970858cafe46574c634754aba2a96e6f"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/prjNTitle.tbl",
+          "size": 155648,
+          "sha256": "f15a3ad21bcdd1f148bf547d0e25dad5f14e8114ab540b20c4e6a31c5951d6be",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S37.zip",
+              "entry": "Binaries/table/prjNTitle.tbl",
+              "index": 1,
+              "size": 155648,
+              "sha256": "f15a3ad21bcdd1f148bf547d0e25dad5f14e8114ab540b20c4e6a31c5951d6be"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/PrjNTutorialList.tbl",
+          "size": 32768,
+          "sha256": "906e6dfacda1c5c2ac47115d4b4fbeec0f2a964b7c5341013716cee4258638d6",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S37.zip",
+              "entry": "Binaries/table/PrjNTutorialList.tbl",
+              "index": 1,
+              "size": 32768,
+              "sha256": "906e6dfacda1c5c2ac47115d4b4fbeec0f2a964b7c5341013716cee4258638d6"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/PrjNWaitingRoomInfo.tbl",
+          "size": 16384,
+          "sha256": "614fda0757038f618359f70d0f8e4c25e4a03b706be40fe71e962a545da13578",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S37.zip",
+              "entry": "Binaries/table/PrjNWaitingRoomInfo.tbl",
+              "index": 1,
+              "size": 16384,
+              "sha256": "614fda0757038f618359f70d0f8e4c25e4a03b706be40fe71e962a545da13578"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/ServerNotice.tbl",
+          "size": 24576,
+          "sha256": "82d513ac333eefcfb4f4dc61e95b7b9412f03fdf77821a767051c5f320cab8be",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S37.zip",
+              "entry": "Binaries/table/ServerNotice.tbl",
+              "index": 1,
+              "size": 24576,
+              "sha256": "82d513ac333eefcfb4f4dc61e95b7b9412f03fdf77821a767051c5f320cab8be"
+            }
+          ]
+        },
+        {
+          "rel_path": "Binaries/table/TextFilteringList.tbl",
+          "size": 475136,
+          "sha256": "d158bfccc23e5fa6cf2a3be284c469d2b64ccbcc7ef4ddb0ac69e78849727b11",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S37.zip",
+              "entry": "Binaries/table/TextFilteringList.tbl",
+              "index": 1,
+              "size": 475136,
+              "sha256": "d158bfccc23e5fa6cf2a3be284c469d2b64ccbcc7ef4ddb0ac69e78849727b11"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Content/Maps/bg_event_kdksmalla.umap",
+          "size": 1588273,
+          "sha256": "15cdffa79d1cf9f9643dfe543d0d043b529c19e20a7945d7898d8d77ae0ccb73",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S37.zip",
+              "entry": "NurienGame/Content/Maps/bg_event_kdksmalla.umap",
+              "index": 1,
+              "size": 1588273,
+              "sha256": "15cdffa79d1cf9f9643dfe543d0d043b529c19e20a7945d7898d8d77ae0ccb73"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Content/Maps/bg_lounge_kdksmalla.upk",
+          "size": 5520018,
+          "sha256": "a665d0a7a529e666e467d14e4da9946ee24bf2ea845164d7b3d279a3f8e6dc2d",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S37.zip",
+              "entry": "NurienGame/Content/Maps/bg_lounge_kdksmalla.upk",
+              "index": 1,
+              "size": 5520018,
+              "sha256": "a665d0a7a529e666e467d14e4da9946ee24bf2ea845164d7b3d279a3f8e6dc2d"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Content/Maps/bg_roomchar_kdkdressrooma.upk",
+          "size": 7756624,
+          "sha256": "37fd3fe1d6d801bad1a05c0388d8b7b4e6da9dab7d23f448a22a7fc220f21af3",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S37.zip",
+              "entry": "NurienGame/Content/Maps/bg_roomchar_kdkdressrooma.upk",
+              "index": 1,
+              "size": 7756624,
+              "sha256": "37fd3fe1d6d801bad1a05c0388d8b7b4e6da9dab7d23f448a22a7fc220f21af3"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Content/Maps/bg_roomchar_kdkdressrooma_high.umap",
+          "size": 600161,
+          "sha256": "6f1fcb09c216d2375bde3b16ff16e299a1fd2058f2abd23e0f463330731299b0",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S37.zip",
+              "entry": "NurienGame/Content/Maps/bg_roomchar_kdkdressrooma_high.umap",
+              "index": 1,
+              "size": 600161,
+              "sha256": "6f1fcb09c216d2375bde3b16ff16e299a1fd2058f2abd23e0f463330731299b0"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Content/Maps/bg_roomchar_kdkdressroomF_high.umap",
+          "size": 528610,
+          "sha256": "6b16fc4fd1be03cf01a1b9efa58912735d81fa0b17cee68f472163b6487a16fc",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S37.zip",
+              "entry": "NurienGame/Content/Maps/bg_roomchar_kdkdressroomF_high.umap",
+              "index": 1,
+              "size": 528610,
+              "sha256": "6b16fc4fd1be03cf01a1b9efa58912735d81fa0b17cee68f472163b6487a16fc"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Content/Maps/bg_roomchar_kdkdressroomM_high.umap",
+          "size": 528686,
+          "sha256": "2c324c66b16dbf94abf4dfa3210357c4e597a2b66190e798e9893684e4236072",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S37.zip",
+              "entry": "NurienGame/Content/Maps/bg_roomchar_kdkdressroomM_high.umap",
+              "index": 1,
+              "size": 528686,
+              "sha256": "2c324c66b16dbf94abf4dfa3210357c4e597a2b66190e798e9893684e4236072"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Content/Packages/anim/anim_cam_free_a1.upk",
+          "size": 1803608,
+          "sha256": "ade09e6b5f00cd3501dec7cdbf761d09310f70973e5325dd1afedae3c720ac72",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S37.zip",
+              "entry": "NurienGame/Content/Packages/anim/anim_cam_free_a1.upk",
+              "index": 1,
+              "size": 1803608,
+              "sha256": "ade09e6b5f00cd3501dec7cdbf761d09310f70973e5325dd1afedae3c720ac72"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Content/Packages/anim/anim_cam_tree.upk",
+          "size": 3887,
+          "sha256": "f1928edbaad488fac10083f2f26f8a738fbd6e4c6dc2ccf8fae249dec0b2d4bc",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S37.zip",
+              "entry": "NurienGame/Content/Packages/anim/anim_cam_tree.upk",
+              "index": 1,
+              "size": 3887,
+              "sha256": "f1928edbaad488fac10083f2f26f8a738fbd6e4c6dc2ccf8fae249dec0b2d4bc"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Content/Packages/anim/anim_char_face.upk",
+          "size": 110860,
+          "sha256": "a33a5ffd70d6452bdc51029487f4e437436b7a1c73c8d92d1da5c25123b254e6",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S37.zip",
+              "entry": "NurienGame/Content/Packages/anim/anim_char_face.upk",
+              "index": 1,
+              "size": 110860,
+              "sha256": "a33a5ffd70d6452bdc51029487f4e437436b7a1c73c8d92d1da5c25123b254e6"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Content/Packages/anim/anim_char_tree.upk",
+          "size": 69894,
+          "sha256": "13623edb52595376624fc7d2224b28b49bba9e3a17ed39cb85ac79050b2ae99f",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S37.zip",
+              "entry": "NurienGame/Content/Packages/anim/anim_char_tree.upk",
+              "index": 1,
+              "size": 69894,
+              "sha256": "13623edb52595376624fc7d2224b28b49bba9e3a17ed39cb85ac79050b2ae99f"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Content/Packages/anim/anim_Entity_tree.upk",
+          "size": 6226,
+          "sha256": "906bc88a25741a3c6d84ce3346bd90119c8bff537f5c76a2563aa86ca914e8c1",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S37.zip",
+              "entry": "NurienGame/Content/Packages/anim/anim_Entity_tree.upk",
+              "index": 1,
+              "size": 6226,
+              "sha256": "906bc88a25741a3c6d84ce3346bd90119c8bff537f5c76a2563aa86ca914e8c1"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Content/Packages/anim/char/a1m2dan/a_c_a1m2dan_ljhu2m1.upk",
+          "size": 109481,
+          "sha256": "d890f284f74ac5acc1abc188383370551305e11ffad935cad149a59015ba774e",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S37.zip",
+              "entry": "NurienGame/Content/Packages/anim/char/a1m2dan/a_c_a1m2dan_ljhu2m1.upk",
+              "index": 1,
+              "size": 109481,
+              "sha256": "d890f284f74ac5acc1abc188383370551305e11ffad935cad149a59015ba774e"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Content/Packages/anim/char/a1xemo/a_c_a1xemo_jhjsnooze01.upk",
+          "size": 347542,
+          "sha256": "b4bf44ff109091791c02eac13e4900f2d61843ed5b44d6637a0bb1f521c92fa1",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S37.zip",
+              "entry": "NurienGame/Content/Packages/anim/char/a1xemo/a_c_a1xemo_jhjsnooze01.upk",
+              "index": 1,
+              "size": 347542,
+              "sha256": "b4bf44ff109091791c02eac13e4900f2d61843ed5b44d6637a0bb1f521c92fa1"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Content/Packages/anim/char/a53xemo/a_c_a53xemo_baseIdle.upk",
+          "size": 3376422,
+          "sha256": "79f67a396efb772627510fdc4c7530830ff8d95f956bec95af613b10a103b334",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S37.zip",
+              "entry": "NurienGame/Content/Packages/anim/char/a53xemo/a_c_a53xemo_baseIdle.upk",
+              "index": 1,
+              "size": 3376422,
+              "sha256": "79f67a396efb772627510fdc4c7530830ff8d95f956bec95af613b10a103b334"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Content/Packages/anim/char/a9m4dan/a_c_a9m4dan_amjmstar4m01.upk",
+          "size": 181401,
+          "sha256": "60fc1d63856302c464ed327ef28a15df3b5775c2118f5b9776d97ba87853f4f5",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S37.zip",
+              "entry": "NurienGame/Content/Packages/anim/char/a9m4dan/a_c_a9m4dan_amjmstar4m01.upk",
+              "index": 1,
+              "size": 181401,
+              "sha256": "60fc1d63856302c464ed327ef28a15df3b5775c2118f5b9776d97ba87853f4f5"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Content/Packages/anim/char/mdcalm/a_c_mdcalm_ljhidle.upk",
+          "size": 306372,
+          "sha256": "f6a6677da5cc126bcf26b24456480650580b61d85185de9f72ee7047b32e4e37",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S37.zip",
+              "entry": "NurienGame/Content/Packages/anim/char/mdcalm/a_c_mdcalm_ljhidle.upk",
+              "index": 1,
+              "size": 306372,
+              "sha256": "f6a6677da5cc126bcf26b24456480650580b61d85185de9f72ee7047b32e4e37"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Content/Packages/anim/char/mdcalm/a_c_mdcalm_ljhlaugh.upk",
+          "size": 184363,
+          "sha256": "dc9917fc4551664b7bc11f6398d4072005b4b86695daa8c7b9e784a7a2ca4c45",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S37.zip",
+              "entry": "NurienGame/Content/Packages/anim/char/mdcalm/a_c_mdcalm_ljhlaugh.upk",
+              "index": 1,
+              "size": 184363,
+              "sha256": "dc9917fc4551664b7bc11f6398d4072005b4b86695daa8c7b9e784a7a2ca4c45"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Content/Packages/anim/char/mdcalm/a_c_mdcalm_ljhwalk.upk",
+          "size": 181261,
+          "sha256": "0fe4da9958279e31dfbfc4e444cdf2e09266afaf3763e3a4e12337c2c5fe6755",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S37.zip",
+              "entry": "NurienGame/Content/Packages/anim/char/mdcalm/a_c_mdcalm_ljhwalk.upk",
+              "index": 1,
+              "size": 181261,
+              "sha256": "0fe4da9958279e31dfbfc4e444cdf2e09266afaf3763e3a4e12337c2c5fe6755"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Content/Packages/anim/char/mdcalm/a_c_mdcalm_ljhwalkrun.upk",
+          "size": 61475,
+          "sha256": "eb237b463599def30cc2d80a9ed5d4c067b5e3aae59599e0337bb6282a772c6c",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S37.zip",
+              "entry": "NurienGame/Content/Packages/anim/char/mdcalm/a_c_mdcalm_ljhwalkrun.upk",
+              "index": 1,
+              "size": 61475,
+              "sha256": "eb237b463599def30cc2d80a9ed5d4c067b5e3aae59599e0337bb6282a772c6c"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Content/Packages/anim/char/mdcalm/a_c_mdcalm_shygreet.upk",
+          "size": 230640,
+          "sha256": "8109d38ee263641954655e47f952d04c8e66ed437a6c8f65d8b682bcce6bae0c",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S38.zip",
+              "entry": "NurienGame/Content/Packages/anim/char/mdcalm/a_c_mdcalm_shygreet.upk",
+              "index": 1,
+              "size": 230640,
+              "sha256": "8109d38ee263641954655e47f952d04c8e66ed437a6c8f65d8b682bcce6bae0c"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Content/Packages/anim/char/misc/a_c_misc_jhjlturn90.upk",
+          "size": 55816,
+          "sha256": "f98ec1e979412cec38644d7f4a112e69809865e30b3c1fbdb1af8a18b0b411a6",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S38.zip",
+              "entry": "NurienGame/Content/Packages/anim/char/misc/a_c_misc_jhjlturn90.upk",
+              "index": 1,
+              "size": 55816,
+              "sha256": "f98ec1e979412cec38644d7f4a112e69809865e30b3c1fbdb1af8a18b0b411a6"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Content/Packages/anim/char/misc/a_c_misc_jhjrturn90.upk",
+          "size": 52648,
+          "sha256": "af44e3c0e76b800e092ada256183d8e3b530e802868acc0fe006e23133a6e5bc",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S38.zip",
+              "entry": "NurienGame/Content/Packages/anim/char/misc/a_c_misc_jhjrturn90.upk",
+              "index": 1,
+              "size": 52648,
+              "sha256": "af44e3c0e76b800e092ada256183d8e3b530e802868acc0fe006e23133a6e5bc"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Content/Packages/anim/char/pose/a_c_pose_bjishot01.upk",
+          "size": 18784,
+          "sha256": "fea9984159548475432c84f89a634ac415ec45bf1eb79fe25b15468e7babf245",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S38.zip",
+              "entry": "NurienGame/Content/Packages/anim/char/pose/a_c_pose_bjishot01.upk",
+              "index": 1,
+              "size": 18784,
+              "sha256": "fea9984159548475432c84f89a634ac415ec45bf1eb79fe25b15468e7babf245"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Content/Packages/anim/char/pose/a_c_pose_bjishot02.upk",
+          "size": 18757,
+          "sha256": "a62848f4e3d5a5254aa87b0da64bd1023def9e73f55293c6868096826daa8aec",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S38.zip",
+              "entry": "NurienGame/Content/Packages/anim/char/pose/a_c_pose_bjishot02.upk",
+              "index": 1,
+              "size": 18757,
+              "sha256": "a62848f4e3d5a5254aa87b0da64bd1023def9e73f55293c6868096826daa8aec"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Content/Packages/anim/char/stance1/a_c_stance1_10thanividle.upk",
+          "size": 229507,
+          "sha256": "1baab9562da078b35ed274bb57f717277dd7b42e2db1051e2a2a2ab0215e890c",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S38.zip",
+              "entry": "NurienGame/Content/Packages/anim/char/stance1/a_c_stance1_10thanividle.upk",
+              "index": 1,
+              "size": 229507,
+              "sha256": "1baab9562da078b35ed274bb57f717277dd7b42e2db1051e2a2a2ab0215e890c"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Content/Packages/anim/char/stance1/a_c_stance1_10thanivrun.upk",
+          "size": 67244,
+          "sha256": "34621ac9033470662ada81b716bd71e28542a93cf888ffa30f1c865801ad1ac8",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S38.zip",
+              "entry": "NurienGame/Content/Packages/anim/char/stance1/a_c_stance1_10thanivrun.upk",
+              "index": 1,
+              "size": 67244,
+              "sha256": "34621ac9033470662ada81b716bd71e28542a93cf888ffa30f1c865801ad1ac8"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Content/Packages/anim/char/stance1/a_c_stance1_10thanivwalk.upk",
+          "size": 65463,
+          "sha256": "c4d0d2717484e85453ec9692cdf042c75dbb6aea14bcfa0b218e1ce0852f6da3",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S38.zip",
+              "entry": "NurienGame/Content/Packages/anim/char/stance1/a_c_stance1_10thanivwalk.upk",
+              "index": 1,
+              "size": 65463,
+              "sha256": "c4d0d2717484e85453ec9692cdf042c75dbb6aea14bcfa0b218e1ce0852f6da3"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Content/Packages/anim/char_templet.upk",
+          "size": 1416299,
+          "sha256": "3e9c48e63fb139d6294c8a72357f850ff35ee8a6b166ae61ee0d860ed32d11dc",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S38.zip",
+              "entry": "NurienGame/Content/Packages/anim/char_templet.upk",
+              "index": 1,
+              "size": 1416299,
+              "sha256": "3e9c48e63fb139d6294c8a72357f850ff35ee8a6b166ae61ee0d860ed32d11dc"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Content/Packages/anim/ecs_HomeEntityAnimationInfo.upk",
+          "size": 16104083,
+          "sha256": "7a54695dfa46fe5a692b8299a4c4748919a6323fbfe13317c0858a0d4d48769a",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S38.zip",
+              "entry": "NurienGame/Content/Packages/anim/ecs_HomeEntityAnimationInfo.upk",
+              "index": 1,
+              "size": 16104083,
+              "sha256": "7a54695dfa46fe5a692b8299a4c4748919a6323fbfe13317c0858a0d4d48769a"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Content/Packages/anim/pet/cat/Moggy/a_p_c_Moggy_amjcutefail.upk",
+          "size": 119016,
+          "sha256": "11e3cca659863ea3ccca6406d40976b0b3d98028f38c053504f3da7ae8a063a7",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S38.zip",
+              "entry": "NurienGame/Content/Packages/anim/pet/cat/Moggy/a_p_c_Moggy_amjcutefail.upk",
+              "index": 1,
+              "size": 119016,
+              "sha256": "11e3cca659863ea3ccca6406d40976b0b3d98028f38c053504f3da7ae8a063a7"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Content/Packages/anim/pet/cat/Moggy/a_p_c_Moggy_amjeat.upk",
+          "size": 206244,
+          "sha256": "1417bf45c42b931e029e622c3dada7dfb6e9aa3065fab188b4677cecc6c527b0",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S38.zip",
+              "entry": "NurienGame/Content/Packages/anim/pet/cat/Moggy/a_p_c_Moggy_amjeat.upk",
+              "index": 1,
+              "size": 206244,
+              "sha256": "1417bf45c42b931e029e622c3dada7dfb6e9aa3065fab188b4677cecc6c527b0"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Content/Packages/ccs/char_fst/a_c_f_a53xemo_champflag.upk",
+          "size": 77393,
+          "sha256": "d0f199a9e387009a279dd83fb25d6edb264f3f2de3a5af6972a6e55a93c3683a",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S38.zip",
+              "entry": "NurienGame/Content/Packages/ccs/char_fst/a_c_f_a53xemo_champflag.upk",
+              "index": 1,
+              "size": 77393,
+              "sha256": "d0f199a9e387009a279dd83fb25d6edb264f3f2de3a5af6972a6e55a93c3683a"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Content/Packages/ccs/char_fst/a_c_f_ride_champflag.upk",
+          "size": 77390,
+          "sha256": "bc0f9914d3ccccb92344de1e18c78a628e5aeec631f41c9e97fab764337efa99",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S38.zip",
+              "entry": "NurienGame/Content/Packages/ccs/char_fst/a_c_f_ride_champflag.upk",
+              "index": 1,
+              "size": 77390,
+              "sha256": "bc0f9914d3ccccb92344de1e18c78a628e5aeec631f41c9e97fab764337efa99"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Content/Packages/ccs/char_fst/c_c_f_hair_ahjhug.upk",
+          "size": 1382456,
+          "sha256": "42f84c19ea262370121969f3e2eb1d7484a085586c4aca19feb88b7754fa03df",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S38.zip",
+              "entry": "NurienGame/Content/Packages/ccs/char_fst/c_c_f_hair_ahjhug.upk",
+              "index": 1,
+              "size": 1382456,
+              "sha256": "42f84c19ea262370121969f3e2eb1d7484a085586c4aca19feb88b7754fa03df"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Content/Packages/ccs/char_fst/c_c_f_hair_hhtbandal.upk",
+          "size": 635364,
+          "sha256": "5eb037d73e5a32bb92d3dc26045fc91f990cc9d818c4703759fff49dcf73e81a",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S38.zip",
+              "entry": "NurienGame/Content/Packages/ccs/char_fst/c_c_f_hair_hhtbandal.upk",
+              "index": 1,
+              "size": 635364,
+              "sha256": "5eb037d73e5a32bb92d3dc26045fc91f990cc9d818c4703759fff49dcf73e81a"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Content/Packages/ccs/char_fst/c_c_f_jacket_bandbunny.upk",
+          "size": 6255791,
+          "sha256": "87f2125e6b18f6d48e859413d4dd73f9a0ae9d0c9501a175c76e5356f18f0725",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S38.zip",
+              "entry": "NurienGame/Content/Packages/ccs/char_fst/c_c_f_jacket_bandbunny.upk",
+              "index": 1,
+              "size": 6255791,
+              "sha256": "87f2125e6b18f6d48e859413d4dd73f9a0ae9d0c9501a175c76e5356f18f0725"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Content/Packages/ccs/char_fst/c_c_f_jacket_bsjaug.upk",
+          "size": 2539741,
+          "sha256": "39acc2086cc22072f9287b8a379320e82f30461681751c302593390e071afd0c",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S38.zip",
+              "entry": "NurienGame/Content/Packages/ccs/char_fst/c_c_f_jacket_bsjaug.upk",
+              "index": 1,
+              "size": 2539741,
+              "sha256": "39acc2086cc22072f9287b8a379320e82f30461681751c302593390e071afd0c"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Content/Packages/ccs/char_fst/c_c_f_onepiece_chucky.upk",
+          "size": 2718114,
+          "sha256": "3c331349f2eb711ab4e2bb5df3c2466fa3ff455813d8d51825a5f52ec8c2a9d4",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S38.zip",
+              "entry": "NurienGame/Content/Packages/ccs/char_fst/c_c_f_onepiece_chucky.upk",
+              "index": 1,
+              "size": 2718114,
+              "sha256": "3c331349f2eb711ab4e2bb5df3c2466fa3ff455813d8d51825a5f52ec8c2a9d4"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Content/Packages/ccs/char_fst/c_c_f_onepiece_cncxqipao.upk",
+          "size": 1137266,
+          "sha256": "9d1cde0dcdfe343c65ecf1fae357943b218d997b0dd18aebd8554875825a86b1",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S38.zip",
+              "entry": "NurienGame/Content/Packages/ccs/char_fst/c_c_f_onepiece_cncxqipao.upk",
+              "index": 1,
+              "size": 1137266,
+              "sha256": "9d1cde0dcdfe343c65ecf1fae357943b218d997b0dd18aebd8554875825a86b1"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Content/Packages/ccs/char_fst/c_c_f_pants_cnjxjeana.upk",
+          "size": 522097,
+          "sha256": "ebb844b29dd02f330518fe8fb819ab2b871a42ade63f4d5bdec984e5bf0e7d79",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S38.zip",
+              "entry": "NurienGame/Content/Packages/ccs/char_fst/c_c_f_pants_cnjxjeana.upk",
+              "index": 1,
+              "size": 522097,
+              "sha256": "ebb844b29dd02f330518fe8fb819ab2b871a42ade63f4d5bdec984e5bf0e7d79"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Content/Packages/ccs/char_fst/c_c_f_pants_cnjxjeansa.upk",
+          "size": 758824,
+          "sha256": "fe9875bf4ff3a5a20a6ee65916420b5a2a0e8f3995d7bbaf8ee6703a679fc042",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S38.zip",
+              "entry": "NurienGame/Content/Packages/ccs/char_fst/c_c_f_pants_cnjxjeansa.upk",
+              "index": 1,
+              "size": 758824,
+              "sha256": "fe9875bf4ff3a5a20a6ee65916420b5a2a0e8f3995d7bbaf8ee6703a679fc042"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Content/Packages/ccs/char_fst/c_c_f_shirt_bsjaug.upk",
+          "size": 3074974,
+          "sha256": "23f475f00984bfeb48d85f229ed0322807abbc0f5a7a52455e7666ba7ab70693",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S38.zip",
+              "entry": "NurienGame/Content/Packages/ccs/char_fst/c_c_f_shirt_bsjaug.upk",
+              "index": 1,
+              "size": 3074974,
+              "sha256": "23f475f00984bfeb48d85f229ed0322807abbc0f5a7a52455e7666ba7ab70693"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Content/Packages/ccs/char_fst/c_c_f_shirt_bsjauga.upk",
+          "size": 2507882,
+          "sha256": "e72e8436182b6e2720732da8112eaf9f75dfab34a65d57bc14a04858ef6dcbe0",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S38.zip",
+              "entry": "NurienGame/Content/Packages/ccs/char_fst/c_c_f_shirt_bsjauga.upk",
+              "index": 1,
+              "size": 2507882,
+              "sha256": "e72e8436182b6e2720732da8112eaf9f75dfab34a65d57bc14a04858ef6dcbe0"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Content/Packages/ccs/char_fst/c_c_f_shoes_ajsfball.upk",
+          "size": 851457,
+          "sha256": "0cafc7c11335e7451eb9f6f628a1c12a29f1fc1622641020c89b065bb2674d7c",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S38.zip",
+              "entry": "NurienGame/Content/Packages/ccs/char_fst/c_c_f_shoes_ajsfball.upk",
+              "index": 1,
+              "size": 851457,
+              "sha256": "0cafc7c11335e7451eb9f6f628a1c12a29f1fc1622641020c89b065bb2674d7c"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Content/Packages/ccs/char_fst/c_c_f_shoes_bsjaug.upk",
+          "size": 3018817,
+          "sha256": "f03623f725d7c17c337e3b15a4033cf826664671b1e05c18d06d1bc93d33f8ef",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S38.zip",
+              "entry": "NurienGame/Content/Packages/ccs/char_fst/c_c_f_shoes_bsjaug.upk",
+              "index": 1,
+              "size": 3018817,
+              "sha256": "f03623f725d7c17c337e3b15a4033cf826664671b1e05c18d06d1bc93d33f8ef"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Content/Packages/ccs/char_fst/c_c_f_skirt_bsjjan25.upk",
+          "size": 4977086,
+          "sha256": "c07febf1f22a6e685e3f93d7337bb85698c13f31b7ff16fd2d407005b9098ed1",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S39.zip",
+              "entry": "NurienGame/Content/Packages/ccs/char_fst/c_c_f_skirt_bsjjan25.upk",
+              "index": 1,
+              "size": 4977086,
+              "sha256": "c07febf1f22a6e685e3f93d7337bb85698c13f31b7ff16fd2d407005b9098ed1"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Content/Packages/ccs/char_fst/c_c_f_skirt_bsjnov.upk",
+          "size": 7005341,
+          "sha256": "deb51f38cc860c0dac93fb03ada72b2dcd91d09038dcfae98c6b8e05e665b0e0",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S39.zip",
+              "entry": "NurienGame/Content/Packages/ccs/char_fst/c_c_f_skirt_bsjnov.upk",
+              "index": 1,
+              "size": 7005341,
+              "sha256": "deb51f38cc860c0dac93fb03ada72b2dcd91d09038dcfae98c6b8e05e665b0e0"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Content/Packages/ccs/char_mst/a_c_m_a53xemo_champflag.upk",
+          "size": 77293,
+          "sha256": "fb86659408b824d7803264863a2debefc961a8bee8ffbdc780c9f4c7aecacf0f",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S39.zip",
+              "entry": "NurienGame/Content/Packages/ccs/char_mst/a_c_m_a53xemo_champflag.upk",
+              "index": 1,
+              "size": 77293,
+              "sha256": "fb86659408b824d7803264863a2debefc961a8bee8ffbdc780c9f4c7aecacf0f"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Content/Packages/ccs/char_mst/a_c_m_ride_champflag.upk",
+          "size": 77290,
+          "sha256": "c29b1fc205e3fb511c6ba6463c0b79c5c6968ec3126294f67ac3882fd8fd2cc3",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S39.zip",
+              "entry": "NurienGame/Content/Packages/ccs/char_mst/a_c_m_ride_champflag.upk",
+              "index": 1,
+              "size": 77290,
+              "sha256": "c29b1fc205e3fb511c6ba6463c0b79c5c6968ec3126294f67ac3882fd8fd2cc3"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Content/Packages/ccs/char_mst/c_c_m_hair_hhteyetwo.upk",
+          "size": 723535,
+          "sha256": "7e098b027aa394fb747a9bada1b6d9c4c9241620eb6701ed5c2aae09a317c940",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S39.zip",
+              "entry": "NurienGame/Content/Packages/ccs/char_mst/c_c_m_hair_hhteyetwo.upk",
+              "index": 1,
+              "size": 723535,
+              "sha256": "7e098b027aa394fb747a9bada1b6d9c4c9241620eb6701ed5c2aae09a317c940"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Content/Packages/ccs/char_mst/c_c_m_hair_hhthiwave.upk",
+          "size": 917234,
+          "sha256": "031317af519030c3547ec7249ada62cc537022640ffd8a2b52acc98ec3ac4bd7",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S39.zip",
+              "entry": "NurienGame/Content/Packages/ccs/char_mst/c_c_m_hair_hhthiwave.upk",
+              "index": 1,
+              "size": 917234,
+              "sha256": "031317af519030c3547ec7249ada62cc537022640ffd8a2b52acc98ec3ac4bd7"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Content/Packages/ccs/char_mst/c_c_m_jacket_bandbunny.upk",
+          "size": 280069,
+          "sha256": "aa48f9c0b796afc836cea49dee0ef4b28fe527f8e4816956c4f1bc85bbfedec3",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S39.zip",
+              "entry": "NurienGame/Content/Packages/ccs/char_mst/c_c_m_jacket_bandbunny.upk",
+              "index": 1,
+              "size": 280069,
+              "sha256": "aa48f9c0b796afc836cea49dee0ef4b28fe527f8e4816956c4f1bc85bbfedec3"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Content/Packages/ccs/char_mst/c_c_m_jacket_bsjdec.upk",
+          "size": 9648130,
+          "sha256": "a7169a8f1ea8923429bec0504d4974c8f13c7eb4831152c3963f36d3e4314b06",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S39.zip",
+              "entry": "NurienGame/Content/Packages/ccs/char_mst/c_c_m_jacket_bsjdec.upk",
+              "index": 1,
+              "size": 9648130,
+              "sha256": "a7169a8f1ea8923429bec0504d4974c8f13c7eb4831152c3963f36d3e4314b06"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Content/Packages/ccs/char_mst/c_c_m_onepiece_chucky.upk",
+          "size": 2342247,
+          "sha256": "507f96fbb606d0167aee20123780104bfa7df13de86fb2d997854037fe8ee0fd",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S39.zip",
+              "entry": "NurienGame/Content/Packages/ccs/char_mst/c_c_m_onepiece_chucky.upk",
+              "index": 1,
+              "size": 2342247,
+              "sha256": "507f96fbb606d0167aee20123780104bfa7df13de86fb2d997854037fe8ee0fd"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Content/Packages/ccs/char_mst/c_c_m_onepiece_cncxoverralls.upk",
+          "size": 2336492,
+          "sha256": "c1536980a817d3c5d4e204f7476bb2dbd235036bc1198524bdbbaf5544d815d8",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S40.zip",
+              "entry": "NurienGame/Content/Packages/ccs/char_mst/c_c_m_onepiece_cncxoverralls.upk",
+              "index": 1,
+              "size": 2336492,
+              "sha256": "c1536980a817d3c5d4e204f7476bb2dbd235036bc1198524bdbbaf5544d815d8"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Content/Packages/ccs/char_mst/c_c_m_pants_bsjsep.upk",
+          "size": 9623605,
+          "sha256": "94cf5850aebbd84fbca47e314c984f1ed69906f444a498c0e9c1c6ebdfae1130",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S40.zip",
+              "entry": "NurienGame/Content/Packages/ccs/char_mst/c_c_m_pants_bsjsep.upk",
+              "index": 1,
+              "size": 9623605,
+              "sha256": "94cf5850aebbd84fbca47e314c984f1ed69906f444a498c0e9c1c6ebdfae1130"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Content/Packages/ccs/char_mst/c_c_m_pants_bsjsepa.upk",
+          "size": 5253885,
+          "sha256": "606476526fbc5d566f04a40149ad47c8c0a5364f70c65b11539982faa0f27c84",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S40.zip",
+              "entry": "NurienGame/Content/Packages/ccs/char_mst/c_c_m_pants_bsjsepa.upk",
+              "index": 1,
+              "size": 5253885,
+              "sha256": "606476526fbc5d566f04a40149ad47c8c0a5364f70c65b11539982faa0f27c84"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Content/Packages/ccs/char_mst/c_c_m_shirt_ajsdblcadi.upk",
+          "size": 1058728,
+          "sha256": "3fb5456fc757fea7e1d9145174e8a47567e564b1b180a772a9ab051568db8ade",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S40.zip",
+              "entry": "NurienGame/Content/Packages/ccs/char_mst/c_c_m_shirt_ajsdblcadi.upk",
+              "index": 1,
+              "size": 1058728,
+              "sha256": "3fb5456fc757fea7e1d9145174e8a47567e564b1b180a772a9ab051568db8ade"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Content/Packages/ccs/char_mst/c_c_m_shirt_ajssilket.upk",
+          "size": 951763,
+          "sha256": "71b55c2d4654ce5371089c152683e6fba7f852bbc389b1a49bdd21b72642f0f9",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S40.zip",
+              "entry": "NurienGame/Content/Packages/ccs/char_mst/c_c_m_shirt_ajssilket.upk",
+              "index": 1,
+              "size": 951763,
+              "sha256": "71b55c2d4654ce5371089c152683e6fba7f852bbc389b1a49bdd21b72642f0f9"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Content/Packages/ccs/char_mst/c_c_m_shoes_bsjdec.upk",
+          "size": 5537783,
+          "sha256": "4e307895a6b26d2c64b9917e6b874f6fcdcdfc6a459b107471f23826fadab190",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S40.zip",
+              "entry": "NurienGame/Content/Packages/ccs/char_mst/c_c_m_shoes_bsjdec.upk",
+              "index": 1,
+              "size": 5537783,
+              "sha256": "4e307895a6b26d2c64b9917e6b874f6fcdcdfc6a459b107471f23826fadab190"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Content/Packages/ccs/char_mst/c_c_m_shoes_bsjjan25.upk",
+          "size": 8488264,
+          "sha256": "e194569de54474d3c86c686c6dcd2b72a1cf23e3cb741be9473244f6ae192556",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S41.zip",
+              "entry": "NurienGame/Content/Packages/ccs/char_mst/c_c_m_shoes_bsjjan25.upk",
+              "index": 1,
+              "size": 8488264,
+              "sha256": "e194569de54474d3c86c686c6dcd2b72a1cf23e3cb741be9473244f6ae192556"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Content/Packages/ecs/e_n/ecs_e_n_20221110_spacecraft.upk",
+          "size": 4924836,
+          "sha256": "be3743ed0d1768a595b0aca9963c2cc16081ab5c108d4005fed6a6bfbc269eaa",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S41.zip",
+              "entry": "NurienGame/Content/Packages/ecs/e_n/ecs_e_n_20221110_spacecraft.upk",
+              "index": 1,
+              "size": 4924836,
+              "sha256": "be3743ed0d1768a595b0aca9963c2cc16081ab5c108d4005fed6a6bfbc269eaa"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Content/Packages/ecs/e_n/ecs_e_n_26blossom_ljemball01.upk",
+          "size": 241619,
+          "sha256": "e7ec63623d85a39d232ecab347e8b7272c18d48915c34c04bf2b51789c22bb54",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S41.zip",
+              "entry": "NurienGame/Content/Packages/ecs/e_n/ecs_e_n_26blossom_ljemball01.upk",
+              "index": 1,
+              "size": 241619,
+              "sha256": "e7ec63623d85a39d232ecab347e8b7272c18d48915c34c04bf2b51789c22bb54"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Content/Packages/ecs/e_n/ecs_e_n_26blossom_ljemball02.upk",
+          "size": 192905,
+          "sha256": "b244b11451d225c5f32106a7ce82bddcbab1ba9c8fbd98abefc655300bd0fef0",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S41.zip",
+              "entry": "NurienGame/Content/Packages/ecs/e_n/ecs_e_n_26blossom_ljemball02.upk",
+              "index": 1,
+              "size": 192905,
+              "sha256": "b244b11451d225c5f32106a7ce82bddcbab1ba9c8fbd98abefc655300bd0fef0"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Content/Packages/ecs/e_n/ecs_e_n_26blossom_ljepiano01.upk",
+          "size": 12798946,
+          "sha256": "0d35ad60a5a7a31d59ab3cc00fe7107c83adedb210c2df8d6cb0891a0bdd35ec",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S41.zip",
+              "entry": "NurienGame/Content/Packages/ecs/e_n/ecs_e_n_26blossom_ljepiano01.upk",
+              "index": 1,
+              "size": 12798946,
+              "sha256": "0d35ad60a5a7a31d59ab3cc00fe7107c83adedb210c2df8d6cb0891a0bdd35ec"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Content/Packages/ecs/e_n/ecs_e_n_angel_kddbed01.upk",
+          "size": 8638485,
+          "sha256": "7593e4c0402d32bb6a9f9e6942d90df5abfc195eacb26353a4b5cdd425612963",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S41.zip",
+              "entry": "NurienGame/Content/Packages/ecs/e_n/ecs_e_n_angel_kddbed01.upk",
+              "index": 1,
+              "size": 8638485,
+              "sha256": "7593e4c0402d32bb6a9f9e6942d90df5abfc195eacb26353a4b5cdd425612963"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Content/Packages/ecs/ecs_common_texture.upk",
+          "size": 2456479,
+          "sha256": "3db174743bc38233e0885567e1c46217444fc21dceb5930d6c26f9f1a87db565",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S42.zip",
+              "entry": "NurienGame/Content/Packages/ecs/ecs_common_texture.upk",
+              "index": 1,
+              "size": 2456479,
+              "sha256": "3db174743bc38233e0885567e1c46217444fc21dceb5930d6c26f9f1a87db565"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Content/Packages/ecs/ecs_custom_base.upk",
+          "size": 181492544,
+          "sha256": "43821aa07e92c8337680fc9f6ccfa88412042dbfa4de19fd5201a1b95ceeef9a",
+          "split": true,
+          "parts": [
+            {
+              "archive": "S42.zip",
+              "entry": "NurienGame/Content/Packages/ecs/ecs_custom_base.upk.__part001",
+              "index": 1,
+              "size": 18500000,
+              "sha256": "fb9c1b01cd93d375ff3be70fe1a9842a5604ef1c4a3a9ff9e45f28f86a9c155b"
+            },
+            {
+              "archive": "S43.zip",
+              "entry": "NurienGame/Content/Packages/ecs/ecs_custom_base.upk.__part002",
+              "index": 2,
+              "size": 18500000,
+              "sha256": "2eed996668db85bd08e843999ccb7cbb24e03a3858e49be615605a7b4a7f10fc"
+            },
+            {
+              "archive": "S44.zip",
+              "entry": "NurienGame/Content/Packages/ecs/ecs_custom_base.upk.__part003",
+              "index": 3,
+              "size": 18500000,
+              "sha256": "152e6574731269ea70fc5f3c6ccd4ca71031ff37375917431379deab6ad79920"
+            },
+            {
+              "archive": "S45.zip",
+              "entry": "NurienGame/Content/Packages/ecs/ecs_custom_base.upk.__part004",
+              "index": 4,
+              "size": 18500000,
+              "sha256": "35bf430a656bd87552ffa13de9458d874f26a216b64bcd899ccdcb797076acff"
+            },
+            {
+              "archive": "S45.zip",
+              "entry": "NurienGame/Content/Packages/ecs/ecs_custom_base.upk.__part005",
+              "index": 5,
+              "size": 18500000,
+              "sha256": "ca9cede37614f217abfb86b9ca09a30ee800df74886b3012f41667dd75fe72d2"
+            },
+            {
+              "archive": "S46.zip",
+              "entry": "NurienGame/Content/Packages/ecs/ecs_custom_base.upk.__part006",
+              "index": 6,
+              "size": 18500000,
+              "sha256": "b94f7ef82c66c1e2804815a6dd5a80a36845eb9839610f6f8cb3d3d7e3cfcf7d"
+            },
+            {
+              "archive": "S47.zip",
+              "entry": "NurienGame/Content/Packages/ecs/ecs_custom_base.upk.__part007",
+              "index": 7,
+              "size": 18500000,
+              "sha256": "321d23596ea733f50ee7a6f341a066365cc9aa44951dc8ea2d3f80206473eb7a"
+            },
+            {
+              "archive": "S48.zip",
+              "entry": "NurienGame/Content/Packages/ecs/ecs_custom_base.upk.__part008",
+              "index": 8,
+              "size": 18500000,
+              "sha256": "783b8dac93301fe77edac96c850995888a901a277c3382824a2e1e5f283fe2e3"
+            },
+            {
+              "archive": "S49.zip",
+              "entry": "NurienGame/Content/Packages/ecs/ecs_custom_base.upk.__part009",
+              "index": 9,
+              "size": 18500000,
+              "sha256": "363970d5688e9a0d9bc88536320f6ba7d88061a3e9d81899b46addd1362c0c14"
+            },
+            {
+              "archive": "S50.zip",
+              "entry": "NurienGame/Content/Packages/ecs/ecs_custom_base.upk.__part010",
+              "index": 10,
+              "size": 14992544,
+              "sha256": "2ea5ea50ab26dba5b8f11cb256d2755a707ff82ef00c95a477cec705e45896df"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Content/Packages/ecs/ecs_env.upk",
+          "size": 4047387,
+          "sha256": "25bc4736fe9c5ff6a02d679b86a7c9f83801488b6e7233268a43e4a26ab7112e",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S50.zip",
+              "entry": "NurienGame/Content/Packages/ecs/ecs_env.upk",
+              "index": 1,
+              "size": 4047387,
+              "sha256": "25bc4736fe9c5ff6a02d679b86a7c9f83801488b6e7233268a43e4a26ab7112e"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Content/Packages/ecs/ecs_HomeEntityUCCInfo.upk",
+          "size": 1011159,
+          "sha256": "1042b8c054c55036da8451187d6b6dc3dfc3aa30f9029b8cd19d47b6fdcdb3db",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S50.zip",
+              "entry": "NurienGame/Content/Packages/ecs/ecs_HomeEntityUCCInfo.upk",
+              "index": 1,
+              "size": 1011159,
+              "sha256": "1042b8c054c55036da8451187d6b6dc3dfc3aa30f9029b8cd19d47b6fdcdb3db"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Content/Packages/ecs/ecs_HomeUCCInfo.upk",
+          "size": 58924,
+          "sha256": "5066149c9a3b1b2d11198dec6842bfa38cc5bac508d831a948b18a8e0ebc82c8",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S50.zip",
+              "entry": "NurienGame/Content/Packages/ecs/ecs_HomeUCCInfo.upk",
+              "index": 1,
+              "size": 58924,
+              "sha256": "5066149c9a3b1b2d11198dec6842bfa38cc5bac508d831a948b18a8e0ebc82c8"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Content/Packages/ecs/ecs_material.upk",
+          "size": 4412399,
+          "sha256": "651df741682c92e21f06354423894bc11d6f875918382f5141853f7132cc7823",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S51.zip",
+              "entry": "NurienGame/Content/Packages/ecs/ecs_material.upk",
+              "index": 1,
+              "size": 4412399,
+              "sha256": "651df741682c92e21f06354423894bc11d6f875918382f5141853f7132cc7823"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Content/Packages/ecs/ecs_toplighta.upk",
+          "size": 52333,
+          "sha256": "45dc58a47dece49521f87757fbc47e05236f0220b55bd6f8b4a19155efcda19d",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S51.zip",
+              "entry": "NurienGame/Content/Packages/ecs/ecs_toplighta.upk",
+              "index": 1,
+              "size": 52333,
+              "sha256": "45dc58a47dece49521f87757fbc47e05236f0220b55bd6f8b4a19155efcda19d"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Content/Packages/ecs/f_a/ecs_f_a_cjygh.upk",
+          "size": 14765499,
+          "sha256": "bf08881d273bbb973e3c642082623868f68066d125723eb23b42ec13d10004a4",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S51.zip",
+              "entry": "NurienGame/Content/Packages/ecs/f_a/ecs_f_a_cjygh.upk",
+              "index": 1,
+              "size": 14765499,
+              "sha256": "bf08881d273bbb973e3c642082623868f68066d125723eb23b42ec13d10004a4"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Content/Packages/ecs/f_a/ecs_f_a_cjygh_day.umap",
+          "size": 1307246,
+          "sha256": "a2c0ef4c6edf95a9ca5a97915732f8731001658b541a7f51b4b5a4162521016f",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S51.zip",
+              "entry": "NurienGame/Content/Packages/ecs/f_a/ecs_f_a_cjygh_day.umap",
+              "index": 1,
+              "size": 1307246,
+              "sha256": "a2c0ef4c6edf95a9ca5a97915732f8731001658b541a7f51b4b5a4162521016f"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Content/Packages/ecs/o/ecs_o_g_buildingSet.upk",
+          "size": 4061869,
+          "sha256": "fdfe065954ba13b291e965ef6c8b1d3d8010edc260c699d34ae4e472335bd9fe",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S51.zip",
+              "entry": "NurienGame/Content/Packages/ecs/o/ecs_o_g_buildingSet.upk",
+              "index": 1,
+              "size": 4061869,
+              "sha256": "fdfe065954ba13b291e965ef6c8b1d3d8010edc260c699d34ae4e472335bd9fe"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Content/Packages/ecs/o/ecs_o_g_cjycastle.upk",
+          "size": 10991990,
+          "sha256": "f3a59a21189cab319034247989cbf2f0cd249db3dff670705b9189ca27727dce",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S52.zip",
+              "entry": "NurienGame/Content/Packages/ecs/o/ecs_o_g_cjycastle.upk",
+              "index": 1,
+              "size": 10991990,
+              "sha256": "f3a59a21189cab319034247989cbf2f0cd249db3dff670705b9189ca27727dce"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Content/Packages/npc/npc_labrador.upk",
+          "size": 933747,
+          "sha256": "343cb1f7c2ea27091ceb2ce8fd43264c39355195ed1ee2687b693c283f797154",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S52.zip",
+              "entry": "NurienGame/Content/Packages/npc/npc_labrador.upk",
+              "index": 1,
+              "size": 933747,
+              "sha256": "343cb1f7c2ea27091ceb2ce8fd43264c39355195ed1ee2687b693c283f797154"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Content/Packages/Pet/l/1Beluga/pet_l_1Beluga_lsw1Beluga01.upk",
+          "size": 1220766,
+          "sha256": "e20da00d1063e520a680c1b5efda7b52d82db353a51176345b905bad9802baab",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S52.zip",
+              "entry": "NurienGame/Content/Packages/Pet/l/1Beluga/pet_l_1Beluga_lsw1Beluga01.upk",
+              "index": 1,
+              "size": 1220766,
+              "sha256": "e20da00d1063e520a680c1b5efda7b52d82db353a51176345b905bad9802baab"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Localization/INT/AutoNamingTable.int",
+          "size": 9508,
+          "sha256": "cc5c9df1e1c0f93f2f2eb74f101458c31fe97b35f07426442e991979d866780a",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S52.zip",
+              "entry": "NurienGame/Localization/INT/AutoNamingTable.int",
+              "index": 1,
+              "size": 9508,
+              "sha256": "cc5c9df1e1c0f93f2f2eb74f101458c31fe97b35f07426442e991979d866780a"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Localization/INT/CharCreateTableLT.int",
+          "size": 12884,
+          "sha256": "b1d1072be29bb5ef91f34431914e89206a6e51118a98addad2f28c5518d6a75a",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S52.zip",
+              "entry": "NurienGame/Localization/INT/CharCreateTableLT.int",
+              "index": 1,
+              "size": 12884,
+              "sha256": "b1d1072be29bb5ef91f34431914e89206a6e51118a98addad2f28c5518d6a75a"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Localization/INT/ChattingAction.int",
+          "size": 21514,
+          "sha256": "16ed949d31a9801bf4a8c2b5f7a088171a926836b19a5ea997afe686d6705143",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S52.zip",
+              "entry": "NurienGame/Localization/INT/ChattingAction.int",
+              "index": 1,
+              "size": 21514,
+              "sha256": "16ed949d31a9801bf4a8c2b5f7a088171a926836b19a5ea997afe686d6705143"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Localization/INT/GFxUI.int",
+          "size": 157912,
+          "sha256": "fb112a34a16e8bf6b2c94257b6b17d9693c523c42337014dde9fce26d82c8f8e",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S52.zip",
+              "entry": "NurienGame/Localization/INT/GFxUI.int",
+              "index": 1,
+              "size": 157912,
+              "sha256": "fb112a34a16e8bf6b2c94257b6b17d9693c523c42337014dde9fce26d82c8f8e"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Localization/INT/HomeUCCInfoList.int",
+          "size": 2,
+          "sha256": "6b6daa8334bbcc8f6b5906b6c04be041d92700b74024f73f50e0a9f0dae5f06f",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S52.zip",
+              "entry": "NurienGame/Localization/INT/HomeUCCInfoList.int",
+              "index": 1,
+              "size": 2,
+              "sha256": "6b6daa8334bbcc8f6b5906b6c04be041d92700b74024f73f50e0a9f0dae5f06f"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Localization/INT/MstarClan.int",
+          "size": 2354,
+          "sha256": "517c9f514d0096545dd933da79a007eb63c51ec851102a3d0722f9bf0030ce21",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S52.zip",
+              "entry": "NurienGame/Localization/INT/MstarClan.int",
+              "index": 1,
+              "size": 2354,
+              "sha256": "517c9f514d0096545dd933da79a007eb63c51ec851102a3d0722f9bf0030ce21"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Localization/INT/MStarGame.int",
+          "size": 41574,
+          "sha256": "34319aaa3e36415f10078243a3622bc394f25f00d1cbfcdc637b3917ef52b8a9",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S52.zip",
+              "entry": "NurienGame/Localization/INT/MStarGame.int",
+              "index": 1,
+              "size": 41574,
+              "sha256": "34319aaa3e36415f10078243a3622bc394f25f00d1cbfcdc637b3917ef52b8a9"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Localization/INT/MstarHomeGardening.int",
+          "size": 587208,
+          "sha256": "7c875567b54f85a2f26983c2d0817d5b6a20e8dcbcb907c2a667b9c994f0ad85",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S52.zip",
+              "entry": "NurienGame/Localization/INT/MstarHomeGardening.int",
+              "index": 1,
+              "size": 587208,
+              "sha256": "7c875567b54f85a2f26983c2d0817d5b6a20e8dcbcb907c2a667b9c994f0ad85"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Localization/INT/MstarMusicList.int",
+          "size": 328540,
+          "sha256": "6cacdf663b45bba636f67dffc1581d9b9a78df4356dc2389d68bf6027afc92cf",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S52.zip",
+              "entry": "NurienGame/Localization/INT/MstarMusicList.int",
+              "index": 1,
+              "size": 328540,
+              "sha256": "6cacdf663b45bba636f67dffc1581d9b9a78df4356dc2389d68bf6027afc92cf"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Localization/INT/MstarNpcmode.int",
+          "size": 30624,
+          "sha256": "b7d169742a290658af3f7021462e111eb0597adef9905ecf484f14a5d2706ecf",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S52.zip",
+              "entry": "NurienGame/Localization/INT/MstarNpcmode.int",
+              "index": 1,
+              "size": 30624,
+              "sha256": "b7d169742a290658af3f7021462e111eb0597adef9905ecf484f14a5d2706ecf"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Localization/INT/MstarServerList.int",
+          "size": 752,
+          "sha256": "00cb564fcdf38c5f631b0e081661425498a524ca8a005085fbbe40cce902c04d",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S52.zip",
+              "entry": "NurienGame/Localization/INT/MstarServerList.int",
+              "index": 1,
+              "size": 752,
+              "sha256": "00cb564fcdf38c5f631b0e081661425498a524ca8a005085fbbe40cce902c04d"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Localization/INT/MstarSystemData.int",
+          "size": 42844,
+          "sha256": "31ecc5ad74581d8b6d4d02daf5877b8b92f53b52cda85984ba7ee32acc7e5a02",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S52.zip",
+              "entry": "NurienGame/Localization/INT/MstarSystemData.int",
+              "index": 1,
+              "size": 42844,
+              "sha256": "31ecc5ad74581d8b6d4d02daf5877b8b92f53b52cda85984ba7ee32acc7e5a02"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Localization/INT/MstarWedPre.int",
+          "size": 2874,
+          "sha256": "329e056b600ca1eb24b692fff627184adc6cb52b51cad07ee7af8be59d37fc54",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S52.zip",
+              "entry": "NurienGame/Localization/INT/MstarWedPre.int",
+              "index": 1,
+              "size": 2874,
+              "sha256": "329e056b600ca1eb24b692fff627184adc6cb52b51cad07ee7af8be59d37fc54"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Localization/INT/MUStageTable.int",
+          "size": 898,
+          "sha256": "6b487ddee877215629dc169faea826abd333a75da9c1cc75168c64a59f95787b",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S52.zip",
+              "entry": "NurienGame/Localization/INT/MUStageTable.int",
+              "index": 1,
+              "size": 898,
+              "sha256": "6b487ddee877215629dc169faea826abd333a75da9c1cc75168c64a59f95787b"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Localization/INT/PrjNAnimSeqList.int",
+          "size": 16228,
+          "sha256": "5b5da981afc59ab8413367b7f48a150efda85675c1fbbd95b821c28c789f7c02",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S52.zip",
+              "entry": "NurienGame/Localization/INT/PrjNAnimSeqList.int",
+              "index": 1,
+              "size": 16228,
+              "sha256": "5b5da981afc59ab8413367b7f48a150efda85675c1fbbd95b821c28c789f7c02"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Localization/INT/PrjNBrandList.int",
+          "size": 55612976,
+          "sha256": "a18649765fdfc6b511ca65c11df8e602384a6388fc869fb4dc47a42ff274bec6",
+          "split": true,
+          "parts": [
+            {
+              "archive": "S52.zip",
+              "entry": "NurienGame/Localization/INT/PrjNBrandList.int.__part001",
+              "index": 1,
+              "size": 18500000,
+              "sha256": "7bfdc060b2edb368447a33b834b6d2f82477a64311417dd11f0b4a6e73e4d3ec"
+            },
+            {
+              "archive": "S52.zip",
+              "entry": "NurienGame/Localization/INT/PrjNBrandList.int.__part002",
+              "index": 2,
+              "size": 18500000,
+              "sha256": "cb39bf4c917615a77bdcaa94750dbb59400ab15a4f01405d173a57dd27b1e338"
+            },
+            {
+              "archive": "S53.zip",
+              "entry": "NurienGame/Localization/INT/PrjNBrandList.int.__part003",
+              "index": 3,
+              "size": 18500000,
+              "sha256": "6c0a890fa2cbf5ec3f182d564d6afc4e2621d1c724e651c0812d7627cdc7cb5d"
+            },
+            {
+              "archive": "S53.zip",
+              "entry": "NurienGame/Localization/INT/PrjNBrandList.int.__part004",
+              "index": 4,
+              "size": 112976,
+              "sha256": "05e9ea986d51dfde44aaa9622a920b6219417e8d8e61fc62459990d17df315f0"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Localization/INT/PrjNCharacterDBdefaultvalue.int",
+          "size": 1010,
+          "sha256": "376ea1169adfbccee0cf6ec42eecb710c3955fa53c7fc9fed2fbf653b5904753",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S53.zip",
+              "entry": "NurienGame/Localization/INT/PrjNCharacterDBdefaultvalue.int",
+              "index": 1,
+              "size": 1010,
+              "sha256": "376ea1169adfbccee0cf6ec42eecb710c3955fa53c7fc9fed2fbf653b5904753"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Localization/INT/PrjNConstellation.int",
+          "size": 218404,
+          "sha256": "8bdb6027bf3b9f6c4d3d80b673fa0c6ce239dd933f7d9ad792dbc305992f9918",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S53.zip",
+              "entry": "NurienGame/Localization/INT/PrjNConstellation.int",
+              "index": 1,
+              "size": 218404,
+              "sha256": "8bdb6027bf3b9f6c4d3d80b673fa0c6ce239dd933f7d9ad792dbc305992f9918"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Localization/INT/PrjNEvent.int",
+          "size": 1738,
+          "sha256": "32208295c8e12a4d531f85a8651f050e7cc958ec03cda93f96c542cfef8fd155",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S53.zip",
+              "entry": "NurienGame/Localization/INT/PrjNEvent.int",
+              "index": 1,
+              "size": 1738,
+              "sha256": "32208295c8e12a4d531f85a8651f050e7cc958ec03cda93f96c542cfef8fd155"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Localization/INT/PrjNEventList.int",
+          "size": 13490,
+          "sha256": "0d196c6560ec623982d50969054a8bb9a3256bc67b2a78be321f80ebce504762",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S53.zip",
+              "entry": "NurienGame/Localization/INT/PrjNEventList.int",
+              "index": 1,
+              "size": 13490,
+              "sha256": "0d196c6560ec623982d50969054a8bb9a3256bc67b2a78be321f80ebce504762"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Localization/INT/PrjNItemList.int",
+          "size": 10941386,
+          "sha256": "0f4ccd47fdec0b1e1e0cedd25b9611aa1ffc1fdee661eda954b19c1d601cc80a",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S53.zip",
+              "entry": "NurienGame/Localization/INT/PrjNItemList.int",
+              "index": 1,
+              "size": 10941386,
+              "sha256": "0f4ccd47fdec0b1e1e0cedd25b9611aa1ffc1fdee661eda954b19c1d601cc80a"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Localization/INT/PrjNItemType.int",
+          "size": 19316,
+          "sha256": "c4086fe4bec8588eae613e7dfafe3149ebfa2e701d7e73ab3efe1a18a9651095",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S53.zip",
+              "entry": "NurienGame/Localization/INT/PrjNItemType.int",
+              "index": 1,
+              "size": 19316,
+              "sha256": "c4086fe4bec8588eae613e7dfafe3149ebfa2e701d7e73ab3efe1a18a9651095"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Localization/INT/PrjNLoungeInfo.int",
+          "size": 1514,
+          "sha256": "c71bf6a75cd277c9411bc2851ffc193f3d184a8570e8b36905c9f3d85a28523d",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S53.zip",
+              "entry": "NurienGame/Localization/INT/PrjNLoungeInfo.int",
+              "index": 1,
+              "size": 1514,
+              "sha256": "c71bf6a75cd277c9411bc2851ffc193f3d184a8570e8b36905c9f3d85a28523d"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Localization/INT/PrjNManageTable.int",
+          "size": 178,
+          "sha256": "e667e244716262a4574147a54a1c88ba18877fac35796feb5fe39d95253f745f",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S53.zip",
+              "entry": "NurienGame/Localization/INT/PrjNManageTable.int",
+              "index": 1,
+              "size": 178,
+              "sha256": "e667e244716262a4574147a54a1c88ba18877fac35796feb5fe39d95253f745f"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Localization/INT/PrjNMessageTable.int",
+          "size": 209538,
+          "sha256": "f17fd0768b335fa70b53b6a2a5538d0d5886242dc99146626562292a9ad22504",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S53.zip",
+              "entry": "NurienGame/Localization/INT/PrjNMessageTable.int",
+              "index": 1,
+              "size": 209538,
+              "sha256": "f17fd0768b335fa70b53b6a2a5538d0d5886242dc99146626562292a9ad22504"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Localization/INT/PrjNMissionList.int",
+          "size": 257356,
+          "sha256": "ee4e40bf37e03960b4316ec95693eedb0f9881fd4b0c5761cb1b67a621ff9db1",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S53.zip",
+              "entry": "NurienGame/Localization/INT/PrjNMissionList.int",
+              "index": 1,
+              "size": 257356,
+              "sha256": "ee4e40bf37e03960b4316ec95693eedb0f9881fd4b0c5761cb1b67a621ff9db1"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Localization/INT/PrjNNPC.int",
+          "size": 122130,
+          "sha256": "145fe485029515b48ccbbb26bbb8887348105aad962c65ffd09e7de0d9e676e7",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S53.zip",
+              "entry": "NurienGame/Localization/INT/PrjNNPC.int",
+              "index": 1,
+              "size": 122130,
+              "sha256": "145fe485029515b48ccbbb26bbb8887348105aad962c65ffd09e7de0d9e676e7"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Localization/INT/PrjNPetList.int",
+          "size": 244042,
+          "sha256": "39e408ba88d62c924704b4f0a5782e0b1f047f58325e3735b68cf51eba769be6",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S53.zip",
+              "entry": "NurienGame/Localization/INT/PrjNPetList.int",
+              "index": 1,
+              "size": 244042,
+              "sha256": "39e408ba88d62c924704b4f0a5782e0b1f047f58325e3735b68cf51eba769be6"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Localization/INT/PrjNQuestList.int",
+          "size": 867178,
+          "sha256": "bd4cfa2f2974edf5076162b155e16533d845ebf4b673a0d42fc3c3c0f398eae1",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S53.zip",
+              "entry": "NurienGame/Localization/INT/PrjNQuestList.int",
+              "index": 1,
+              "size": 867178,
+              "sha256": "bd4cfa2f2974edf5076162b155e16533d845ebf4b673a0d42fc3c3c0f398eae1"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Localization/INT/PrjNQuiztable.int",
+          "size": 7022,
+          "sha256": "74dfb89fab2ae67a91e1072af4acddf3880805f4253d0b455e8e261059548565",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S53.zip",
+              "entry": "NurienGame/Localization/INT/PrjNQuiztable.int",
+              "index": 1,
+              "size": 7022,
+              "sha256": "74dfb89fab2ae67a91e1072af4acddf3880805f4253d0b455e8e261059548565"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Localization/INT/PrjNRewardList.int",
+          "size": 3443402,
+          "sha256": "a5e8fb551258e62f83223a0452cbeb14567f4aec80927219084bb457fd118263",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S53.zip",
+              "entry": "NurienGame/Localization/INT/PrjNRewardList.int",
+              "index": 1,
+              "size": 3443402,
+              "sha256": "a5e8fb551258e62f83223a0452cbeb14567f4aec80927219084bb457fd118263"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Localization/INT/PrjNServersideFactors.int",
+          "size": 2,
+          "sha256": "6b6daa8334bbcc8f6b5906b6c04be041d92700b74024f73f50e0a9f0dae5f06f",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S53.zip",
+              "entry": "NurienGame/Localization/INT/PrjNServersideFactors.int",
+              "index": 1,
+              "size": 2,
+              "sha256": "6b6daa8334bbcc8f6b5906b6c04be041d92700b74024f73f50e0a9f0dae5f06f"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Localization/INT/PrjNSetupProperties.int",
+          "size": 532,
+          "sha256": "d0b12f6919171b9a1d38c0893d9cccd7af6e633ef2b9d846cb23cdcd2bf60461",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S53.zip",
+              "entry": "NurienGame/Localization/INT/PrjNSetupProperties.int",
+              "index": 1,
+              "size": 532,
+              "sha256": "d0b12f6919171b9a1d38c0893d9cccd7af6e633ef2b9d846cb23cdcd2bf60461"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Localization/INT/prjNTitle.int",
+          "size": 50442,
+          "sha256": "c46d11966f5abff3f37becf23ecc95155c29d5d9980ae9d113a70f634dbb1651",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S53.zip",
+              "entry": "NurienGame/Localization/INT/prjNTitle.int",
+              "index": 1,
+              "size": 50442,
+              "sha256": "c46d11966f5abff3f37becf23ecc95155c29d5d9980ae9d113a70f634dbb1651"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Localization/INT/PrjNTutorialList.int",
+          "size": 17110,
+          "sha256": "a79cd2c779616130bc4b230fddd302b658d4406f7e822d6284a192a0f65a1818",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S53.zip",
+              "entry": "NurienGame/Localization/INT/PrjNTutorialList.int",
+              "index": 1,
+              "size": 17110,
+              "sha256": "a79cd2c779616130bc4b230fddd302b658d4406f7e822d6284a192a0f65a1818"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Localization/INT/PrjNWaitingRoomInfo.int",
+          "size": 2,
+          "sha256": "6b6daa8334bbcc8f6b5906b6c04be041d92700b74024f73f50e0a9f0dae5f06f",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S53.zip",
+              "entry": "NurienGame/Localization/INT/PrjNWaitingRoomInfo.int",
+              "index": 1,
+              "size": 2,
+              "sha256": "6b6daa8334bbcc8f6b5906b6c04be041d92700b74024f73f50e0a9f0dae5f06f"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Localization/INT/ServerNotice.int",
+          "size": 12664,
+          "sha256": "191e9359a5f84a6b118925002acaa7974d60a8c4e1f3b4d8ccb40ffcd221f32f",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S53.zip",
+              "entry": "NurienGame/Localization/INT/ServerNotice.int",
+              "index": 1,
+              "size": 12664,
+              "sha256": "191e9359a5f84a6b118925002acaa7974d60a8c4e1f3b4d8ccb40ffcd221f32f"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Localization/INT/TextFilteringList.int",
+          "size": 355052,
+          "sha256": "559eaa8677279a88cb57856b8ede233f03da9ad78dafa7853f4ec1fe9b6bb264",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S53.zip",
+              "entry": "NurienGame/Localization/INT/TextFilteringList.int",
+              "index": 1,
+              "size": 355052,
+              "sha256": "559eaa8677279a88cb57856b8ede233f03da9ad78dafa7853f4ec1fe9b6bb264"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Localization/RUS/AutoNamingTable.rus",
+          "size": 9508,
+          "sha256": "cc5c9df1e1c0f93f2f2eb74f101458c31fe97b35f07426442e991979d866780a",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S53.zip",
+              "entry": "NurienGame/Localization/RUS/AutoNamingTable.rus",
+              "index": 1,
+              "size": 9508,
+              "sha256": "cc5c9df1e1c0f93f2f2eb74f101458c31fe97b35f07426442e991979d866780a"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Localization/RUS/CharCreateTableLT.rus",
+          "size": 12884,
+          "sha256": "b1d1072be29bb5ef91f34431914e89206a6e51118a98addad2f28c5518d6a75a",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S53.zip",
+              "entry": "NurienGame/Localization/RUS/CharCreateTableLT.rus",
+              "index": 1,
+              "size": 12884,
+              "sha256": "b1d1072be29bb5ef91f34431914e89206a6e51118a98addad2f28c5518d6a75a"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Localization/RUS/ChattingAction.rus",
+          "size": 21514,
+          "sha256": "16ed949d31a9801bf4a8c2b5f7a088171a926836b19a5ea997afe686d6705143",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S53.zip",
+              "entry": "NurienGame/Localization/RUS/ChattingAction.rus",
+              "index": 1,
+              "size": 21514,
+              "sha256": "16ed949d31a9801bf4a8c2b5f7a088171a926836b19a5ea997afe686d6705143"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Localization/RUS/GFxUI.rus",
+          "size": 162722,
+          "sha256": "0c779c78161ae5c8af094f40fd46767027884bd0f3e960b34fbca0a290c0f2f4",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S53.zip",
+              "entry": "NurienGame/Localization/RUS/GFxUI.rus",
+              "index": 1,
+              "size": 162722,
+              "sha256": "0c779c78161ae5c8af094f40fd46767027884bd0f3e960b34fbca0a290c0f2f4"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Localization/RUS/HomeUCCInfoList.rus",
+          "size": 2,
+          "sha256": "6b6daa8334bbcc8f6b5906b6c04be041d92700b74024f73f50e0a9f0dae5f06f",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S53.zip",
+              "entry": "NurienGame/Localization/RUS/HomeUCCInfoList.rus",
+              "index": 1,
+              "size": 2,
+              "sha256": "6b6daa8334bbcc8f6b5906b6c04be041d92700b74024f73f50e0a9f0dae5f06f"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Localization/RUS/MstarClan.rus",
+          "size": 2354,
+          "sha256": "517c9f514d0096545dd933da79a007eb63c51ec851102a3d0722f9bf0030ce21",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S53.zip",
+              "entry": "NurienGame/Localization/RUS/MstarClan.rus",
+              "index": 1,
+              "size": 2354,
+              "sha256": "517c9f514d0096545dd933da79a007eb63c51ec851102a3d0722f9bf0030ce21"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Localization/RUS/MStarGame.rus",
+          "size": 83330,
+          "sha256": "d7aa0b3af5e406dd1533d7b1af3f61eb8e47e1eb31629d2c4d1f50e59aa7fdd4",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S53.zip",
+              "entry": "NurienGame/Localization/RUS/MStarGame.rus",
+              "index": 1,
+              "size": 83330,
+              "sha256": "d7aa0b3af5e406dd1533d7b1af3f61eb8e47e1eb31629d2c4d1f50e59aa7fdd4"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Localization/RUS/MstarHomeGardening.rus",
+          "size": 587208,
+          "sha256": "7c875567b54f85a2f26983c2d0817d5b6a20e8dcbcb907c2a667b9c994f0ad85",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S53.zip",
+              "entry": "NurienGame/Localization/RUS/MstarHomeGardening.rus",
+              "index": 1,
+              "size": 587208,
+              "sha256": "7c875567b54f85a2f26983c2d0817d5b6a20e8dcbcb907c2a667b9c994f0ad85"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Localization/RUS/MstarMusicList.rus",
+          "size": 328540,
+          "sha256": "6cacdf663b45bba636f67dffc1581d9b9a78df4356dc2389d68bf6027afc92cf",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S53.zip",
+              "entry": "NurienGame/Localization/RUS/MstarMusicList.rus",
+              "index": 1,
+              "size": 328540,
+              "sha256": "6cacdf663b45bba636f67dffc1581d9b9a78df4356dc2389d68bf6027afc92cf"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Localization/RUS/MstarNpcmode.rus",
+          "size": 30624,
+          "sha256": "b7d169742a290658af3f7021462e111eb0597adef9905ecf484f14a5d2706ecf",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S53.zip",
+              "entry": "NurienGame/Localization/RUS/MstarNpcmode.rus",
+              "index": 1,
+              "size": 30624,
+              "sha256": "b7d169742a290658af3f7021462e111eb0597adef9905ecf484f14a5d2706ecf"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Localization/RUS/MstarServerList.rus",
+          "size": 752,
+          "sha256": "00cb564fcdf38c5f631b0e081661425498a524ca8a005085fbbe40cce902c04d",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S53.zip",
+              "entry": "NurienGame/Localization/RUS/MstarServerList.rus",
+              "index": 1,
+              "size": 752,
+              "sha256": "00cb564fcdf38c5f631b0e081661425498a524ca8a005085fbbe40cce902c04d"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Localization/RUS/MstarSystemData.rus",
+          "size": 42844,
+          "sha256": "31ecc5ad74581d8b6d4d02daf5877b8b92f53b52cda85984ba7ee32acc7e5a02",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S53.zip",
+              "entry": "NurienGame/Localization/RUS/MstarSystemData.rus",
+              "index": 1,
+              "size": 42844,
+              "sha256": "31ecc5ad74581d8b6d4d02daf5877b8b92f53b52cda85984ba7ee32acc7e5a02"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Localization/RUS/MstarWedPre.rus",
+          "size": 2874,
+          "sha256": "329e056b600ca1eb24b692fff627184adc6cb52b51cad07ee7af8be59d37fc54",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S53.zip",
+              "entry": "NurienGame/Localization/RUS/MstarWedPre.rus",
+              "index": 1,
+              "size": 2874,
+              "sha256": "329e056b600ca1eb24b692fff627184adc6cb52b51cad07ee7af8be59d37fc54"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Localization/RUS/MUStageTable.rus",
+          "size": 898,
+          "sha256": "6b487ddee877215629dc169faea826abd333a75da9c1cc75168c64a59f95787b",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S53.zip",
+              "entry": "NurienGame/Localization/RUS/MUStageTable.rus",
+              "index": 1,
+              "size": 898,
+              "sha256": "6b487ddee877215629dc169faea826abd333a75da9c1cc75168c64a59f95787b"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Localization/RUS/PrjNAnimSeqList.rus",
+          "size": 16228,
+          "sha256": "5b5da981afc59ab8413367b7f48a150efda85675c1fbbd95b821c28c789f7c02",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S53.zip",
+              "entry": "NurienGame/Localization/RUS/PrjNAnimSeqList.rus",
+              "index": 1,
+              "size": 16228,
+              "sha256": "5b5da981afc59ab8413367b7f48a150efda85675c1fbbd95b821c28c789f7c02"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Localization/RUS/PrjNBrandList.rus",
+          "size": 55612976,
+          "sha256": "a18649765fdfc6b511ca65c11df8e602384a6388fc869fb4dc47a42ff274bec6",
+          "split": true,
+          "parts": [
+            {
+              "archive": "S53.zip",
+              "entry": "NurienGame/Localization/RUS/PrjNBrandList.rus.__part001",
+              "index": 1,
+              "size": 18500000,
+              "sha256": "7bfdc060b2edb368447a33b834b6d2f82477a64311417dd11f0b4a6e73e4d3ec"
+            },
+            {
+              "archive": "S53.zip",
+              "entry": "NurienGame/Localization/RUS/PrjNBrandList.rus.__part002",
+              "index": 2,
+              "size": 18500000,
+              "sha256": "cb39bf4c917615a77bdcaa94750dbb59400ab15a4f01405d173a57dd27b1e338"
+            },
+            {
+              "archive": "S53.zip",
+              "entry": "NurienGame/Localization/RUS/PrjNBrandList.rus.__part003",
+              "index": 3,
+              "size": 18500000,
+              "sha256": "6c0a890fa2cbf5ec3f182d564d6afc4e2621d1c724e651c0812d7627cdc7cb5d"
+            },
+            {
+              "archive": "S53.zip",
+              "entry": "NurienGame/Localization/RUS/PrjNBrandList.rus.__part004",
+              "index": 4,
+              "size": 112976,
+              "sha256": "05e9ea986d51dfde44aaa9622a920b6219417e8d8e61fc62459990d17df315f0"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Localization/RUS/PrjNCharacterDBdefaultvalue.rus",
+          "size": 1010,
+          "sha256": "376ea1169adfbccee0cf6ec42eecb710c3955fa53c7fc9fed2fbf653b5904753",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S53.zip",
+              "entry": "NurienGame/Localization/RUS/PrjNCharacterDBdefaultvalue.rus",
+              "index": 1,
+              "size": 1010,
+              "sha256": "376ea1169adfbccee0cf6ec42eecb710c3955fa53c7fc9fed2fbf653b5904753"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Localization/RUS/PrjNConstellation.rus",
+          "size": 218404,
+          "sha256": "8bdb6027bf3b9f6c4d3d80b673fa0c6ce239dd933f7d9ad792dbc305992f9918",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S53.zip",
+              "entry": "NurienGame/Localization/RUS/PrjNConstellation.rus",
+              "index": 1,
+              "size": 218404,
+              "sha256": "8bdb6027bf3b9f6c4d3d80b673fa0c6ce239dd933f7d9ad792dbc305992f9918"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Localization/RUS/PrjNEvent.rus",
+          "size": 1738,
+          "sha256": "32208295c8e12a4d531f85a8651f050e7cc958ec03cda93f96c542cfef8fd155",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S53.zip",
+              "entry": "NurienGame/Localization/RUS/PrjNEvent.rus",
+              "index": 1,
+              "size": 1738,
+              "sha256": "32208295c8e12a4d531f85a8651f050e7cc958ec03cda93f96c542cfef8fd155"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Localization/RUS/PrjNEventList.rus",
+          "size": 13490,
+          "sha256": "0d196c6560ec623982d50969054a8bb9a3256bc67b2a78be321f80ebce504762",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S53.zip",
+              "entry": "NurienGame/Localization/RUS/PrjNEventList.rus",
+              "index": 1,
+              "size": 13490,
+              "sha256": "0d196c6560ec623982d50969054a8bb9a3256bc67b2a78be321f80ebce504762"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Localization/RUS/PrjNItemList.rus",
+          "size": 10941386,
+          "sha256": "0f4ccd47fdec0b1e1e0cedd25b9611aa1ffc1fdee661eda954b19c1d601cc80a",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S54.zip",
+              "entry": "NurienGame/Localization/RUS/PrjNItemList.rus",
+              "index": 1,
+              "size": 10941386,
+              "sha256": "0f4ccd47fdec0b1e1e0cedd25b9611aa1ffc1fdee661eda954b19c1d601cc80a"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Localization/RUS/PrjNItemType.rus",
+          "size": 19316,
+          "sha256": "c4086fe4bec8588eae613e7dfafe3149ebfa2e701d7e73ab3efe1a18a9651095",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S54.zip",
+              "entry": "NurienGame/Localization/RUS/PrjNItemType.rus",
+              "index": 1,
+              "size": 19316,
+              "sha256": "c4086fe4bec8588eae613e7dfafe3149ebfa2e701d7e73ab3efe1a18a9651095"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Localization/RUS/PrjNLoungeInfo.rus",
+          "size": 1514,
+          "sha256": "c71bf6a75cd277c9411bc2851ffc193f3d184a8570e8b36905c9f3d85a28523d",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S54.zip",
+              "entry": "NurienGame/Localization/RUS/PrjNLoungeInfo.rus",
+              "index": 1,
+              "size": 1514,
+              "sha256": "c71bf6a75cd277c9411bc2851ffc193f3d184a8570e8b36905c9f3d85a28523d"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Localization/RUS/PrjNManageTable.rus",
+          "size": 178,
+          "sha256": "e667e244716262a4574147a54a1c88ba18877fac35796feb5fe39d95253f745f",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S54.zip",
+              "entry": "NurienGame/Localization/RUS/PrjNManageTable.rus",
+              "index": 1,
+              "size": 178,
+              "sha256": "e667e244716262a4574147a54a1c88ba18877fac35796feb5fe39d95253f745f"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Localization/RUS/PrjNMessageTable.rus",
+          "size": 209538,
+          "sha256": "f17fd0768b335fa70b53b6a2a5538d0d5886242dc99146626562292a9ad22504",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S54.zip",
+              "entry": "NurienGame/Localization/RUS/PrjNMessageTable.rus",
+              "index": 1,
+              "size": 209538,
+              "sha256": "f17fd0768b335fa70b53b6a2a5538d0d5886242dc99146626562292a9ad22504"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Localization/RUS/PrjNMissionList.rus",
+          "size": 257356,
+          "sha256": "ee4e40bf37e03960b4316ec95693eedb0f9881fd4b0c5761cb1b67a621ff9db1",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S54.zip",
+              "entry": "NurienGame/Localization/RUS/PrjNMissionList.rus",
+              "index": 1,
+              "size": 257356,
+              "sha256": "ee4e40bf37e03960b4316ec95693eedb0f9881fd4b0c5761cb1b67a621ff9db1"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Localization/RUS/PrjNNPC.rus",
+          "size": 122130,
+          "sha256": "145fe485029515b48ccbbb26bbb8887348105aad962c65ffd09e7de0d9e676e7",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S54.zip",
+              "entry": "NurienGame/Localization/RUS/PrjNNPC.rus",
+              "index": 1,
+              "size": 122130,
+              "sha256": "145fe485029515b48ccbbb26bbb8887348105aad962c65ffd09e7de0d9e676e7"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Localization/RUS/PrjNPetList.rus",
+          "size": 244042,
+          "sha256": "39e408ba88d62c924704b4f0a5782e0b1f047f58325e3735b68cf51eba769be6",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S54.zip",
+              "entry": "NurienGame/Localization/RUS/PrjNPetList.rus",
+              "index": 1,
+              "size": 244042,
+              "sha256": "39e408ba88d62c924704b4f0a5782e0b1f047f58325e3735b68cf51eba769be6"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Localization/RUS/PrjNQuestList.rus",
+          "size": 867178,
+          "sha256": "bd4cfa2f2974edf5076162b155e16533d845ebf4b673a0d42fc3c3c0f398eae1",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S54.zip",
+              "entry": "NurienGame/Localization/RUS/PrjNQuestList.rus",
+              "index": 1,
+              "size": 867178,
+              "sha256": "bd4cfa2f2974edf5076162b155e16533d845ebf4b673a0d42fc3c3c0f398eae1"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Localization/RUS/PrjNQuiztable.rus",
+          "size": 7022,
+          "sha256": "74dfb89fab2ae67a91e1072af4acddf3880805f4253d0b455e8e261059548565",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S54.zip",
+              "entry": "NurienGame/Localization/RUS/PrjNQuiztable.rus",
+              "index": 1,
+              "size": 7022,
+              "sha256": "74dfb89fab2ae67a91e1072af4acddf3880805f4253d0b455e8e261059548565"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Localization/RUS/PrjNRewardList.rus",
+          "size": 3443402,
+          "sha256": "a5e8fb551258e62f83223a0452cbeb14567f4aec80927219084bb457fd118263",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S54.zip",
+              "entry": "NurienGame/Localization/RUS/PrjNRewardList.rus",
+              "index": 1,
+              "size": 3443402,
+              "sha256": "a5e8fb551258e62f83223a0452cbeb14567f4aec80927219084bb457fd118263"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Localization/RUS/PrjNServersideFactors.rus",
+          "size": 2,
+          "sha256": "6b6daa8334bbcc8f6b5906b6c04be041d92700b74024f73f50e0a9f0dae5f06f",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S54.zip",
+              "entry": "NurienGame/Localization/RUS/PrjNServersideFactors.rus",
+              "index": 1,
+              "size": 2,
+              "sha256": "6b6daa8334bbcc8f6b5906b6c04be041d92700b74024f73f50e0a9f0dae5f06f"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Localization/RUS/PrjNSetupProperties.rus",
+          "size": 532,
+          "sha256": "d0b12f6919171b9a1d38c0893d9cccd7af6e633ef2b9d846cb23cdcd2bf60461",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S54.zip",
+              "entry": "NurienGame/Localization/RUS/PrjNSetupProperties.rus",
+              "index": 1,
+              "size": 532,
+              "sha256": "d0b12f6919171b9a1d38c0893d9cccd7af6e633ef2b9d846cb23cdcd2bf60461"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Localization/RUS/prjNTitle.rus",
+          "size": 50442,
+          "sha256": "c46d11966f5abff3f37becf23ecc95155c29d5d9980ae9d113a70f634dbb1651",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S54.zip",
+              "entry": "NurienGame/Localization/RUS/prjNTitle.rus",
+              "index": 1,
+              "size": 50442,
+              "sha256": "c46d11966f5abff3f37becf23ecc95155c29d5d9980ae9d113a70f634dbb1651"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Localization/RUS/PrjNTutorialList.rus",
+          "size": 17110,
+          "sha256": "a79cd2c779616130bc4b230fddd302b658d4406f7e822d6284a192a0f65a1818",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S54.zip",
+              "entry": "NurienGame/Localization/RUS/PrjNTutorialList.rus",
+              "index": 1,
+              "size": 17110,
+              "sha256": "a79cd2c779616130bc4b230fddd302b658d4406f7e822d6284a192a0f65a1818"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Localization/RUS/PrjNWaitingRoomInfo.rus",
+          "size": 2,
+          "sha256": "6b6daa8334bbcc8f6b5906b6c04be041d92700b74024f73f50e0a9f0dae5f06f",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S54.zip",
+              "entry": "NurienGame/Localization/RUS/PrjNWaitingRoomInfo.rus",
+              "index": 1,
+              "size": 2,
+              "sha256": "6b6daa8334bbcc8f6b5906b6c04be041d92700b74024f73f50e0a9f0dae5f06f"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Localization/RUS/ServerNotice.rus",
+          "size": 12664,
+          "sha256": "191e9359a5f84a6b118925002acaa7974d60a8c4e1f3b4d8ccb40ffcd221f32f",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S54.zip",
+              "entry": "NurienGame/Localization/RUS/ServerNotice.rus",
+              "index": 1,
+              "size": 12664,
+              "sha256": "191e9359a5f84a6b118925002acaa7974d60a8c4e1f3b4d8ccb40ffcd221f32f"
+            }
+          ]
+        },
+        {
+          "rel_path": "NurienGame/Localization/RUS/TextFilteringList.rus",
+          "size": 355052,
+          "sha256": "559eaa8677279a88cb57856b8ede233f03da9ad78dafa7853f4ec1fe9b6bb264",
+          "split": false,
+          "parts": [
+            {
+              "archive": "S54.zip",
+              "entry": "NurienGame/Localization/RUS/TextFilteringList.rus",
+              "index": 1,
+              "size": 355052,
+              "sha256": "559eaa8677279a88cb57856b8ede233f03da9ad78dafa7853f4ec1fe9b6bb264"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
